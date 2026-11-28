@@ -89,6 +89,8 @@ https://a1.asurahosting.com:9380/radio.mp3
 http://max4kcdn.com:8080/live/5161699711/3840575058/183400.m3u8
 #EXTINF:-1  tvg-name="ASTERA FAMILY" tvg-logo="" group-title="کوردستان",ASTERA FAMILY
 http://iptvtree.net:8080/Javamicro/0481fbb702/147455
+#EXTINF:-1  tvg-name="ASTERA Clture" tvg-logo="" group-title="کوردستان",ASTERA Clture
+http://8k.lol:80/19765982173986/15908418752697/898230
 #EXTINF:-1  tvg-name="DUNYA TV" tvg-logo="https://i.postimg.cc/CKk9ztcj/dunya.png" group-title="کوردستان",DUNYA TV
 http://dunyahd.ddns.net/live/DunyaHd/index.m3u8
 #EXTINF:-1  tvg-name="Kelga TV" tvg-logo="https://i.postimg.cc/YqDZmMyR/Kelga-TV.jpg" group-title="کوردستان",Kelga TV
@@ -122,9 +124,9 @@ https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1  tvg-name="Kalapur" tvg-logo="https://i.postimg.cc/nLt2GVGN/496255446-1144041494402484-8735964097426727098-n-jpg-stp-dst-jpg-tt6-cstp-mx2000x2000-ctp-s2000x2000.jpg" group-title="کوردستان",Kalapur
 http://hmaptapy.msostvip.com:80/Q9J6CGHY/2RP6JV6A/19092
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="کوردستان",NRT SPORT
-http://hmaptapy.msostvip.com:80/Q9J6CGHY/2RP6JV6A/5919
+http://8k.lol:80/19765982173986/15908418752697/898345
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="کوردستان",AVA SPORT
-http://hmaptapy.msostvip.com/Q9J6CGHY/2RP6JV6A/1260602
+http://tanbieh.com:80/live/110366811170D/162411098190gH/357551.m3u8
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="کوردستان",ASTERA SPORT
 http://hmaptapy.msostvip.com:80/Q9J6CGHY/2RP6JV6A/6379
 #EXTINF:-1  tvg-name="LD SPORT" tvg-logo="https://i.postimg.cc/dV5htRzX/images-(2).jpg" group-title="کوردستان",LD SPORT
@@ -490,9 +492,9 @@ https://zindikurmanci.zaroktv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1  tvg-name="trtcocuk" tvg-logo="https://i.postimg.cc/j5HprcXp/TRT-Chuchak-200.png" group-title="مناڵان",TRT cocuk
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="وەرزشی",NRT SPORT
-http://hmaptapy.msostvip.com:80/Q9J6CGHY/2RP6JV6A/5919
+http://8k.lol:80/19765982173986/15908418752697/898345
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="وەرزشی",AVA SPORT
-http://hmaptapy.msostvip.com/Q9J6CGHY/2RP6JV6A/1260602
+http://tanbieh.com:80/live/110366811170D/162411098190gH/357551.m3u8
 #EXTINF:-1  tvg-name="Thamanyah 1 " tvg-logo="https://i.postimg.cc/gjGpZQhV/Screenshot-9-7-2026-1739-www-bing-com.jpg" group-title="وەرزشی",Thamanyah 1 4K
 http://tanbieh.com:80/110366811170D/162411098190gH/371512
 #EXTINF:-1  tvg-name="Thamanyah 2 " tvg-logo="https://i.postimg.cc/gjGpZQhV/Screenshot-9-7-2026-1739-www-bing-com.jpg" group-title="وەرزشی",Thamanyah 2 4K
