@@ -127,6 +127,8 @@ http://hmaptapy.msostvip.com:80/Q9J6CGHY/2RP6JV6A/19092
 http://lol.bz/bK2yybqf/hQSD4UY/931930
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="کوردستان",AVA SPORT
 http://lol.bz/bK2yybqf/hQSD4UY/932000
+#EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="کوردستان",AVA SPORT 2
+http://max4kcdn.com:8080/live/5161699711/3840575058/85543.ts
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="کوردستان",ASTERA SPORT
 http://lol.bz/bK2yybqf/hQSD4UY/931992
 #EXTINF:-1  tvg-name="LD SPORT" tvg-logo="https://i.postimg.cc/dV5htRzX/images-(2).jpg" group-title="کوردستان",LD SPORT
@@ -497,6 +499,8 @@ https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 http://lol.bz/bK2yybqf/hQSD4UY/931930
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="وەرزشی",AVA SPORT
 http://lol.bz/bK2yybqf/hQSD4UY/932000
+#EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="وەرزشی",AVA SPORT 2
+http://max4kcdn.com:8080/live/5161699711/3840575058/85543.ts
 #EXTINF:-1  tvg-name="Thamanyah 1 " tvg-logo="https://i.postimg.cc/gjGpZQhV/Screenshot-9-7-2026-1739-www-bing-com.jpg" group-title="وەرزشی",Thamanyah 1 4K
 http://tanbieh.com:80/110366811170D/162411098190gH/371512
 #EXTINF:-1  tvg-name="Thamanyah 2 " tvg-logo="https://i.postimg.cc/gjGpZQhV/Screenshot-9-7-2026-1739-www-bing-com.jpg" group-title="وەرزشی",Thamanyah 2 4K
@@ -504,7 +508,7 @@ http://tanbieh.com:80/110366811170D/162411098190gH/371511
 #EXTINF:-1  tvg-name="IRAQIA SPORT" tvg-logo="https://i.postimg.cc/SxCgBs3J/iraq-sport.png" group-title="وەرزشی",IRAQIA SPORT
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1  tvg-name="beIN SPORTS GLOBAL" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN SPORTS GLOBAL
-http://kobatv.xyz:80/pedrotek104/7868C94CC39F/1484081
+http://falcon-sa.xyz:80/12345678/87654321/212311
 #EXTINF:-1  tvg-name="beIN SPORTS 4K/UHD" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN SPORTS 4K/UHD
 http://195.128.27.253/548607065148/955372318450/2627418.ts
 #EXTINF:-1  tvg-name="beIN Sports 1 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 1
@@ -542,7 +546,7 @@ http://viptvptv.ddns.net/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-name="DOUHOK SPORT" tvg-logo="" group-title="وەرزشی",DOUHOK SPORT
 http://iptvtree.net:8080/Javamicro/0481fbb702/301667
 #EXTINF:-1  tvg-name="Dasinya SPORT" tvg-logo="" group-title="وەرزشی",Dasinya SPORT
-http://iptvch.com:2082/LaithMohamed12/2FnpB3yGgtSk/300349
+http://mag.diamondtv.top:80/pG9TMenC/bFA58Gh/113287
 #EXTINF:-1  tvg-name="Kurdistan SPORT " tvg-logo="https://i.postimg.cc/W1z28BHf/ASO-Sport.png" group-title="وەرزشی",KURDISTAN SPORT
 http://lol.bz/bK2yybqf/hQSD4UY/930281
 #EXTINF:-1  tvg-name="Sper SPORT 1" tvg-logo="" group-title="وەرزشی",Super SPORT 1
@@ -566,47 +570,7 @@ http://lio100.xyz/live/15034094901029/18800196589372/358239.m3u8
 #EXTINF:-1  tvg-name="SKY SPORT LALIGA " tvg-logo="https://i.postimg.cc/J0m2sTRB/sky-sports-logo-1030x579.png" group-title="وەرزشی",SKY SPORT LALIGA
 http://179.60.224.196:8000/play/a0i7/index.m3u8
 #EXTINF:-1  tvg-name="ARO SPORT" tvg-logo="https://i.postimg.cc/RV88r20g/aro-sport.png" group-title="وەرزشی",ARO SPORT
-http://max4kcdn.com:8080/live/5161699711/3840575058/119587.m3u8
-#EXTINF:-1  tvg-name="ARO SPORT 2" tvg-logo="https://i.postimg.cc/RV88r20g/aro-sport.png" group-title="وەرزشی",ARO SPORT 2
-http://185.95.184.33:25461/live/120541/20364/150.m3u8
-#EXTINF:-1  tvg-name="ARO SPORT 3" tvg-logo="https://i.postimg.cc/RV88r20g/aro-sport.png" group-title="وەرزشی",ARO SPORT 3
-http://185.95.184.33:25461/live/120541/20364/200.m3u8
-#EXTINF:-1  tvg-name="DIJI SPORTS" tvg-logo="https://i.postimg.cc/DyZSJgjg/diji-sport.png" group-title="وەرزشی",DIJI SPORTS
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PE7C639D6VY8TCQQ4BYRZT7X/2523/index.m3u8
-#EXTINF:-1  tvg-name="SPORT 1" tvg-logo="https://i.postimg.cc/x8jcPy09/Screenshot-2026-09-09-233134.png" group-title="وەرزشی",SPORT 1
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31568/index.m3u8
-#EXTINF:-1  tvg-name="SPORT 2" tvg-logo="https://i.postimg.cc/x8jcPy09/Screenshot-2026-09-09-233134.png" group-title="وەرزشی",SPORT 2
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31569/index.m3u8
-#EXTINF:-1  tvg-name="test" tvg-logo="" group-title="وەرزشی",test
-http://iptvtree.net:8080/Javamicro/0481fbb702/300287
-#EXTINF:-1  tvg-name="O SPORT 1 4K" tvg-logo="" group-title="وەرزشی", O SPORT 1 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31563/index.m3u8
-#EXTINF:-1  tvg-name="O SPORT 2 4K" tvg-logo="" group-title="وەرزشی", O SPORT 2 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31564/index.m3u8
-#EXTINF:-1  tvg-name="O SPORT 3 4K" tvg-logo="" group-title="وەرزشی", O SPORT 3 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31565/index.m3u8
-#EXTINF:-1  tvg-name="NOVA SORT 3 4K" tvg-logo="" group-title="وەرزشی",NOVA SPORT 3 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31570/index.m3u8
-#EXTINF:-1  tvg-name="NOVA SORT 4 4K" tvg-logo="" group-title="وەرزشی",NOVA SPORT 4 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31571/index.m3u8
-#EXTINF:-1  tvg-name="T SPORT 2 4K" tvg-logo="https://i.postimg.cc/yYkF4szy/giphy.gif" group-title="وەرزشی",T SPORT 2 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31579/index.m3u8
-#EXTINF:-1  tvg-name="T SPORT 3 4K" tvg-logo="https://i.postimg.cc/yYkF4szy/giphy.gif" group-title="وەرزشی",T SPORT 3 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31581/index.m3u8
-#EXTINF:-1  tvg-name="T SPORT 4 4K" tvg-logo="https://i.postimg.cc/yYkF4szy/giphy.gif" group-title="وەرزشی",T SPORT 4 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31582/index.m3u8
-#EXTINF:-1  tvg-name="T SPORT 5 4K" tvg-logo="https://i.postimg.cc/yYkF4szy/giphy.gif" group-title="وەرزشی",T SPORT 5 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31583/index.m3u8
-#EXTINF:-1  tvg-name="T SPORT 6 4K" tvg-logo="https://i.postimg.cc/yYkF4szy/giphy.gif" group-title="وەرزشی",T SPORT 6 4K
-http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31584/index.m3u8
-#EXTINF:-1  tvg-name="SPORT TV 1" tvg-logo="https://i.postimg.cc/4dJ2bg8W/sporttv.gif" group-title="وەرزشی",SPORT TV 1
-http://94.130.32.19:8080/sporttv1/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-name="SPORT TV 2" tvg-logo="https://i.postimg.cc/4dJ2bg8W/sporttv.gif" group-title="وەرزشی",SPORT TV 2
-http://94.130.32.19:8080/sporttv2/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-name="SPORT TV 3" tvg-logo="https://i.postimg.cc/4dJ2bg8W/sporttv.gif" group-title="وەرزشی",SPORT TV 3
-http://94.130.32.19:8080/sporttv3/tracks-v1a1/mono.m3u8                  
-#EXTINF:-1  tvg-name="SPORT TV 4" tvg-logo="https://i.postimg.cc/4dJ2bg8W/sporttv.gif" group-title="وەرزشی",SPORT TV 4
-http://94.130.32.19:8080/sporttv4/tracks-v1a1/mono.m3u8
+http://max4kcdn.com:8080/live/5161699711/3840575058/141670.ts
 #EXTINF:-1  tvg-name="SEE SPORT 1" tvg-logo="https://i.postimg.cc/J4jf63ww/see-sport-1.png" group-title="وەرزشی",SEE SPORT 1
 http://iptvtree.net:8080/Javamicro/0481fbb702/300773
 #EXTINF:-1  tvg-name="SEE SPORT 2" tvg-logo="https://i.postimg.cc/jSLzqcRk/see-sport-2.png" group-title="وەرزشی",SEE SPORT 2
