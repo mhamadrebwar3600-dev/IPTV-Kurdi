@@ -47,8 +47,8 @@ http://avrstream.com:1935/live/SHARTV/playlist.m3u8
 http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 #EXTINF:-1  tvg-name="Peshang" tvg-logo="https://i.postimg.cc/bdXGsDGJ/JVjn-VFh.jpg" group-title="کوردستان",Peshang
 https://stream.forcaroo.com/stream/hls/desktop.m3u8
-#EXTINF:-1  tvg-name="UTV" tvg-logo="" group-title="کوردستان",UTV 
-http://lol.bz/bK2yybqf/hQSD4UY/931929
+#EXTINF:-1  tvg-name="UTV" tvg-logo="https://utvhawler.net/images/logo.png" group-title="کوردستان",UTV 
+http://iptvtree.net:8080/Javamicro/0481fbb702/147494
 #EXTINF:-1  tvg-name="UTV 2" tvg-logo="" group-title="کوردستان",UTV 2
 http://iptvtree.net:8080/Javamicro/0481fbb702/147357
 #EXTINF:-1  tvg-name="WAAR" tvg-logo="https://i.postimg.cc/8CfS5HB9/waar-200.jpg" group-title="کوردستان",WAAR
@@ -70,7 +70,7 @@ https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
 #EXTINF:-1  tvg-name="istar QURAN" tvg-logo="" group-title="کوردستان",istar QURAN
 https://183.giatvcdn.com/giatv/giatv-istar_halabja88/istar_halabja88/chunks.m3u8
 #EXTINF:-1  tvg-name="Babolly" tvg-logo="https://i.postimg.cc/4d2fwCM4/channels4-profile.jpg" group-title="کوردستان",Babolly
-http://iptvch.com:2082/LaithMohamed12/2FnpB3yGgtSk/300329
+http://iptvtree.net:8080/Javamicro/0481fbb702/300700
 #EXTINF:-1  tvg-name="LD AZHIN" tvg-logo="" group-title="کوردستان",LD AZHIN
 http://hmaptapy.msostvip.com/Q9J6CGHY/2RP6JV6A/98935
 #EXTINF:-1  tvg-name="Kurdana" tvg-logo="https://i.postimg.cc/SNGyXftC/kurdana.jpg" group-title="کوردستان",Kurdana
@@ -78,9 +78,9 @@ http://8k.lol:80/19765982173986/15908418752697/898239
 #EXTINF:-1  tvg-name="Znar" tvg-logo="https://i.postimg.cc/9XZJkz9V/znar.jpg" group-title="کوردستان",Znar
 http://iptvtree.net:8080/Javamicro/0481fbb702/286806
 #EXTINF:-1  tvg-name="ZED" tvg-logo="https://i.postimg.cc/SNGVy5D4/zed.png" group-title="کوردستان",ZED
-http://vip01.ddns.us:80/M3MXODWLN1/WQZQLBYLRM/8803
+http://iptvtree.net:8080/Javamicro/0481fbb702/14899
 #EXTINF:-1  tvg-name="ZED +" tvg-logo="https://i.postimg.cc/JnJcSdGS/zed.png" group-title="کوردستان",ZED +
-http://hmaptapy.msostvip.com:80/Q9J6CGHY/2RP6JV6A/5776
+http://iptvtree.net:8080/Javamicro/0481fbb702/300772
 #EXTINF:-1  tvg-name="BMC TV" tvg-logo="https://i.postimg.cc/GtcVv2Rm/bmc.png" group-title="کوردستان",BMC TV
 http://bestrktv.xyz:80/Kristo343/BCE473DFBBF2/1034830
 #EXTINF:-1  tvg-name="Radio Sunnat" tvg-logo="https://i.postimg.cc/tJ86GYsr/tvsunnat.jpg" group-title="کوردستان",Radio Sunnat
@@ -93,8 +93,6 @@ http://iptvtree.net:8080/Javamicro/0481fbb702/147455
 http://lol.bz/bK2yybqf/hQSD4UY/931861
 #EXTINF:-1  tvg-name="DUNYA TV" tvg-logo="https://i.postimg.cc/CKk9ztcj/dunya.png" group-title="کوردستان",DUNYA TV
 http://dunyahd.ddns.net/live/DunyaHd/index.m3u8
-#EXTINF:-1  tvg-name="Kelga TV" tvg-logo="https://i.postimg.cc/YqDZmMyR/Kelga-TV.jpg" group-title="کوردستان",Kelga TV
-https://lbgo.bozztv.com/ssh101/live/Kelga/playlist.m3u8
 #EXTINF:-1  tvg-name="Gali Kurdistan" tvg-logo="https://i.postimg.cc/KzJ0dq9w/GK-200.jpg" group-title="کوردستان",Gali Kurdistan
 https://live.host247.net/gk/gksat/chunklist_w1578718171.m3u8
 #EXTINF:-1  tvg-name="dimen tv" tvg-logo="https://i.postimg.cc/vmfNj98N/channels4-profile-(4).jpg" group-title="کوردستان",dimen tv
@@ -111,8 +109,6 @@ http://imkhd.ddns.net:1935/live/imkhd/tracks-v1a1/mono.m3u8
 http://213.32.255.86:1935/live/Qellat_tv/playlist.m3u8
 #EXTINF:-1  tvg-name="ONE Plus" tvg-logo="https://i.postimg.cc/MTzdFFFG/e9d24802-983f-441e-bd3f-eaa4cb77972c-removebg-preview-(1).png" group-title="کوردستان",ONE Plus
 https://183.giatvcdn.com/giatv/giatv-oneplus/oneplus/chunks.m3u8
-#EXTINF:-1  tvg-name="ASTERA Cltur" tvg-logo="https://i.postimg.cc/y60xh5Qy/astera-folklor.png" group-title="کوردستان",‌ASTERA Cltur
-http://silka.m3um9xplus.org:2052/live/88577072662804/15518509928643/601480.ts
 #EXTINF:-1  tvg-name="MIHRAB-FM" tvg-logo="https://cdn.corenexis.com/f/0FiIGuHjY8H.jpeg" group-title="کوردستان",MIHRAB-FM
 http://bblserver.ddns.net:1935/live/mihrabfm/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-name="JUDII" tvg-logo="https://i.postimg.cc/nLbdvzK1/judii.png" group-title="کوردستان",JUDII
@@ -124,7 +120,7 @@ https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1  tvg-name="Kalapur" tvg-logo="https://i.postimg.cc/nLt2GVGN/496255446-1144041494402484-8735964097426727098-n-jpg-stp-dst-jpg-tt6-cstp-mx2000x2000-ctp-s2000x2000.jpg" group-title="کوردستان",Kalapur
 http://hmaptapy.msostvip.com:80/Q9J6CGHY/2RP6JV6A/19092
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="کوردستان",NRT SPORT
-http://asmr4k.pro:8080/0421020409/05848383993/1294134
+http://iptvtree.net:8080/Javamicro/0481fbb702/300287
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="کوردستان",AVA SPORT
 http://lol.bz/bK2yybqf/hQSD4UY/932000
 #EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="کوردستان",AVA SPORT 2
@@ -132,7 +128,7 @@ http://max4kcdn.com:8080/live/5161699711/3840575058/85543.ts
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="کوردستان",ASTERA SPORT
 http://lol.bz/bK2yybqf/hQSD4UY/931992
 #EXTINF:-1  tvg-name="LD SPORT" tvg-logo="https://i.postimg.cc/dV5htRzX/images-(2).jpg" group-title="کوردستان",LD SPORT
-http://kalaasmr.blog:8080/658886598/4700951103/1294135
+http://iptvtree.net:8080/Javamicro/0481fbb702/300735
 #EXTINF:-1  tvg-name="LD SPORT Cheak " tvg-logo="https://i.postimg.cc/0jvkCrTS/Screenshot-16-7-2026-15318-www-bing.jpg" group-title="کوردستان",LD SPORT Cheak
 http://8k.lol:80/19765982173986/15908418752697/898354
 #EXTINF:-1  tvg-name="ASO Sport " tvg-logo="https://i.postimg.cc/W1z28BHf/ASO-Sport.png" group-title="کوردستان",ASO Sport
@@ -163,16 +159,12 @@ https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpubl
 http://ipsn221.xyz:80/V5TZM67/C24TDNM/1034756
 #EXTINF:-1  tvg-name="Kalhur TV" tvg-logo="https://i.postimg.cc/d0X3dCWn/kalhur.png" group-title="کوردستان",Kalhur TV
 https://fra-prod-catalyst-0.lp-playback.studio/hls/video+533fu77e4641x1qm/index.m3u8
-#EXTINF:-1  tvg-name="FALCON DOC" tvg-logo="" group-title="کوردستان",FALCON DOC
-http://195.128.27.253/548607065148/955372318450/1035237.ts
-#EXTINF:-1  tvg-name="FALCON QURAN" tvg-logo="" group-title="کوردستان",FALCON QURAN
-http://195.128.27.253/548607065148/955372318450/1035236.ts
 #EXTINF:-1  tvg-name="AFARIN KIDS" tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png" group-title="کوردستان",Afarin Kids
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1  tvg-name="Afarin Baxcha" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="کوردستان",Afarin Baxcha
-https://5dcabf026b188.streamlock.net/afarinTV/livestream/chunklist_w286602395.m3u8
+https://afarintv2.flashmediacast.com/afarinTV/livestream/main_stream.m3u8
 #EXTINF:-1  tvg-name="Afarin-FM" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="کوردستان",Afarin-FM
-https://5dcabf026b188.streamlock.net/afarinTV/d1/livestream/chunklist_w1941809216.m3u8
+https://afarintv2.flashmediacast.com/afarinTV/livestream2/main_stream.m3u8
 #EXTINF:-1  tvg-name="FIRST Kids" tvg-logo="https://i.postimg.cc/fTWJBnfD/firstkids.png" group-title="کوردستان",FIRST Kids
 http://core.itsall.pro/live/megapeer/PQubhxj8KGGKSLPAKS/258436.ts
 #EXTINF:-1  tvg-name="JOJO Mama" tvg-logo="https://i.postimg.cc/FFVYysc3/jojomama.jpg" group-title="کوردستان",JOJO Mama
@@ -227,8 +219,8 @@ https://live.host247.net/gk/gkplus/media_w513376264_49067.m3u8
 http://161.97.123.126:8081/stream/mirna/master.m3u8
 #EXTINF:-1  tvg-name="Duhok TV" tvg-logo="https://i.postimg.cc/ZK4Dw42q/Duhok-tv-200.jpg" group-title="کوردستان",Duhok TV
 http://silka.m3um9xplus.org:2052/live/88577072662804/15518509928643/601457.ts
-#EXTINF:-1  tvg-name="NRT 2" tvg-logo="" group-title="کوردستان",NRT 2
-http://iptvch.com:2082/LaithMohamed12/2FnpB3yGgtSk/325870
+#EXTINF:-1  tvg-name="NRT 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/e26a81ca3b9ea405be60a259fb0319c2.png" group-title="کوردستان",NRT 2
+http://iptvtree.net:8080/Javamicro/0481fbb702/820
 #EXTINF:-1  tvg-name="Derin" tvg-logo="https://i.postimg.cc/85mjzRdh/Derin-200.jpg" group-title="کوردستان",Derin
 http://baskhd.ddns.net:40/live/Derin/playlist.m3u8
 #EXTINF:-1  tvg-name="IRAQIA Kurdish" tvg-logo="https://i.postimg.cc/bJQqMQRh/iraqia-kurdish.png" group-title="کوردستان",IRAQIA Kurdish
@@ -404,15 +396,17 @@ https://183.giatvcdn.com/giatv/giatv-onekids/onekids/chunks.m3u8
 #EXTINF:-1  tvg-name="AFARIN KIDS" tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png" group-title="مناڵان",Afarin Kids
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1  tvg-name="Afarin Baxcha" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="مناڵان",Afarin Baxcha
-https://5dcabf026b188.streamlock.net/afarinTV/livestream/chunklist_w286602395.m3u8
+https://afarintv2.flashmediacast.com/afarinTV/livestream/main_stream.m3u8
 #EXTINF:-1  tvg-name="Afarin-FM" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="مناڵان",Afarin-FM
-https://5dcabf026b188.streamlock.net/afarinTV/d1/livestream/chunklist_w1941809216.m3u8
+https://afarintv2.flashmediacast.com/afarinTV/livestream2/main_stream.m3u8
 #EXTINF:-1  tvg-name="Jeem" tvg-logo="https://i.postimg.cc/pL3xJx6W/1731608729.png" group-title="مناڵان",Jeem
 http://8k.lol:80/19765982173986/15908418752697/279437
 #EXTINF:-1  tvg-name="Baraem" tvg-logo="https://i.postimg.cc/76kkj9DC/baraem.jpg" group-title="مناڵان",Baraem
 http://8k.lol:80/19765982173986/15908418752697/279436
 #EXTINF:-1  tvg-name="NEWLAIN KIDS" tvg-logo="https://th.bing.com/th/id/OIP.RNdvXluZBmbpOF1C_sQfBgHaHa?w=108&h=108&c=1&bgcl=a68d15&r=0&o=7&dpr=2&pid=ImgRC&rm=3" group-title="مناڵان",NEWLAIN KIDS
 http://iptvtree.net:8080/Javamicro/0481fbb702/300749
+#EXTINF:-1  tvg-name="Astera Baby" tvg-logo="https://i.postimg.cc/nrXs6XRC/astera-bayby.png" group-title="مناڵان",Astera Baby
+http://iptvtree.net:8080/Javamicro/0481fbb702/24482
 #EXTINF:-1  tvg-name="Baban KIDS" tvg-logo="" group-title="مناڵان", Baban KIDS
 http://lol.bz/bK2yybqf/hQSD4UY/932148
 #EXTINF:-1  tvg-name="test" tvg-logo="" group-title="مناڵان",test
@@ -457,8 +451,6 @@ http://xlion.net:8080/live/Hn544326/3177334236/88027.m3u8
 http://iptvtree.net:8080/Javamicro/0481fbb702/29310
 #EXTINF:-1  tvg-name="Space Toon" tvg-logo="https://i.postimg.cc/MHfT9hHM/spacetoon.png" group-title="مناڵان",Space Toon
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/ST_MENA_NEXT_1080p.m3u8?pkg_media=video&pkg_alone=1&pkg_hm=r9p2hjipmw2kl.m3u8
-#EXTINF:-1  tvg-name="Astera Baby" tvg-logo="https://i.postimg.cc/nrXs6XRC/astera-bayby.png" group-title="مناڵان",Astera Baby
-http://max4kcdn.com:8080/live/5161699711/3840575058/119547.m3u8
 #EXTINF:-1  tvg-name="NIGA Kids" tvg-logo="https://i.postimg.cc/brqb5bGS/niga-kids.png" group-title="مناڵان",NIGA Kids
 http://kcstream.ddns.net:1935/kurdcell/nigakids/playlist.m3u8
 #EXTINF:-1  tvg-name="test" tvg-logo="" group-title="مناڵان",test
@@ -496,7 +488,7 @@ https://zindikurmanci.zaroktv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1  tvg-name="trtcocuk" tvg-logo="https://i.postimg.cc/j5HprcXp/TRT-Chuchak-200.png" group-title="مناڵان",TRT cocuk
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="وەرزشی",NRT SPORT
-http://asmr4k.pro:8080/0421020409/05848383993/1294134
+http://iptvtree.net:8080/Javamicro/0481fbb702/300287
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="وەرزشی",AVA SPORT
 http://lol.bz/bK2yybqf/hQSD4UY/932000
 #EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="وەرزشی",AVA SPORT 2
@@ -532,17 +524,13 @@ http://8k.lol:80/19765982173986/15908418752697/405944
 #EXTINF:-1  tvg-name="b-sports xtra" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",b-sports xtra
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="وەرزشی",ASTERA SPORT
-http://lol.bz/bK2yybqf/hQSD4UY/931992
+http://iptvtree.net:8080/Javamicro/0481fbb702/147456
 #EXTINF:-1  tvg-name="LD SPORT" tvg-logo="https://i.postimg.cc/dV5htRzX/images-(2).jpg" group-title="وەرزشی",LD SPORT
 http://iptvtree.net:8080/Javamicro/0481fbb702/300735
 #EXTINF:-1  tvg-name="LD SPORT Cheak " tvg-logo="https://i.postimg.cc/0jvkCrTS/Screenshot-16-7-2026-15318-www-bing.jpg" group-title="وەرزشی",LD SPORT Cheak
 http://max4kcdn.com:8080/live/5161699711/3840575058/179614.m3u8
 #EXTINF:-1  tvg-name="ASO Sport " tvg-logo="https://i.postimg.cc/W1z28BHf/ASO-Sport.png" group-title="وەرزشی",ASO Sport
 http://lol.bz/bK2yybqf/hQSD4UY/932044
-#EXTINF:-1  tvg-name="FALCONE Sport 1" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/falcon-1-1.png" group-title="وەرزشی",FALCONE Sport 1
-http://viptvptv.ddns.net/live/ku/ku/unit/falcone_1/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-name="FALCONE Sport 2" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/falcon-1-1.png" group-title="وەرزشی",FALCONE Sport 2
-http://viptvptv.ddns.net/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-name="DOUHOK SPORT" tvg-logo="" group-title="وەرزشی",DOUHOK SPORT
 http://iptvtree.net:8080/Javamicro/0481fbb702/301667
 #EXTINF:-1  tvg-name="Dasinya SPORT" tvg-logo="" group-title="وەرزشی",Dasinya SPORT
@@ -980,11 +968,11 @@ http://8k.lol:80/19765982173986/15908418752697/279429
 #EXTINF:-1  tvg-name="beIN DRAMA" tvg-logo="" group-title="Movies",beIN DRAMA
 http://8k.lol:80/19765982173986/15908418752697/279430
 #EXTINF:-1  tvg-name="Astera Movies" tvg-logo="https://cdn.corenexis.com/f/05hY7iOTUMb.png" group-title="Movies",Astera Movies
-http://vip01.ddns.us:80/M3MXODWLN1/WQZQLBYLRM/8844
+http://iptvtree.net:8080/Javamicro/0481fbb702/193421
 #EXTINF:-1  tvg-name="Astera Family" tvg-logo="https://cdn.corenexis.com/f/Sfw2BbO523I.png" group-title="Movies",Astera Family
-http://185.95.184.33:25461/live/120541/20364/175.m3u8
+http://iptvtree.net:8080/Javamicro/0481fbb702/147455
 #EXTINF:-1  tvg-name="Astera Show" tvg-logo="https://cdn.corenexis.com/f/J06dgjkb36E.png" group-title="Movies",Astera Show
-http://vip01.ddns.us:80/M3MXODWLN1/WQZQLBYLRM/8843
+http://iptvtree.net:8080/Javamicro/0481fbb702/193422
 #EXTINF:-1  tvg-name="AVA Family" tvg-logo="https://i.postimg.cc/zfCKvKrz/ava-family-online.jpg" group-title="Movies",AVA Family
 https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1  tvg-name="AVA SERIES" tvg-logo="https://i.postimg.cc/zfCKvKrz/ava-family-online.jpg" group-title="Movies",AVA SERIES
