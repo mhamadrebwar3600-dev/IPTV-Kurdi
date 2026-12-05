@@ -605,6 +605,8 @@ http://iptvch.com:2082/LaithMohamed12/2FnpB3yGgtSk/311872
 http://s2.cdntv.online/low/9mlxywika2/1021/758521.m3u8
 #EXTINF:-1  tvg-name="Setanta Sport 2" tvg-logo="https://i.postimg.cc/T3WJXV63/sentanta.png" group-title="وەرزشی",Setanta Sport 2
 http://s3.cdntv.online/low/9mlxywika2/1022/131753.m3u8
+#EXTINF:-1  tvg-name="Oman Sport" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/612f7162ee.png" group-title="وەرزشی",Oman Sport
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist_b2000000.m3u8
 #EXTINF:-1  tvg-name="Kuwait Sport" tvg-logo="" group-title="وەرزشی",Kuwait Sport
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b900000_t64MzYwcA==.m3u8
 #EXTINF:-1  tvg-name="TVRI SPORTS" tvg-logo="" group-title="وەرزشی",TVRI SPORT
@@ -671,6 +673,8 @@ https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8
 https://dqga3jatxofgx.cloudfront.net/WildEarth480.m3u8
 #EXTINF:-1 tvg-name="ASTERA Docu" tvg-logo="" group-title="دۆکیمێنتاری",ASTERA Docu
 http://silka.m3um9xplus.org:2052/live/88577072662804/15518509928643/601479.ts
+#EXTINF:-1  tvg-name="Oman Dokumentary" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/60b5da80cd.png" group-title="دۆکیمێنتاری",Oman Documentary
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist_b900000_t64NDgwcA==.m3u8
 #EXTINF:-1 tvg-name="TRT Belgesel" tvg-logo="https://i.imgur.com/MGO87pe.png" tvg-id="TRTBelgesel.tr" tvg-chno="8" tvg-country="TR" group-title="دۆکیمێنتاری",TRT Belgesel
 https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
 #EXTINF:-1  tvg-name="Animalbox" tvg-logo="https://i.postimg.cc/3J4YLjyn/Animal-Box-200.png" group-title="دۆکیمێنتاری",Animal Box
@@ -697,6 +701,14 @@ https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/alwoustapublish/alwousta
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
 #EXTINF:-1  tvg-name="AL RASHEED TV" tvg-logo="https://i.postimg.cc/J4GdBbxL/alwousta.jpg" group-title="عەرەبى",AL RASHEED TV
 https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
+#EXTINF:-1  tvg-name="Oman TV" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/61dd71a00e.png" group-title="عەرەبى",Oman TV
+https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist_b900000.m3u8
+#EXTINF:-1  tvg-name="Oman Sport" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/612f7162ee.png" group-title="عەرەبى",Oman Sport
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist_b2000000.m3u8
+#EXTINF:-1  tvg-name="Oman Dokumentary" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/60b5da80cd.png" group-title="عەرەبى",Oman Documentary
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist_b900000_t64NDgwcA==.m3u8
+#EXTINF:-1  tvg-name="Oman Mubasher" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/60b5dac845.png" group-title="عەرەبى",Oman Mubasher
+https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist_b900000_t64NDgwcA==.m3u8
 #EXTINF:-1  tvg-name="Ajman TV" tvg-logo="https://i.postimg.cc/wBSvMDpD/ajman.jpg" group-title="عەرەبى",Ajman TV
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1  tvg-name="Sharjah TV 1" tvg-logo="https://i.postimg.cc/L4r8rVnj/Sharjah-TV.jpg" group-title="عەرەبى",Sharjah TV 1
