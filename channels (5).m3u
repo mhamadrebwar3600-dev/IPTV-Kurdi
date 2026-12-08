@@ -345,8 +345,10 @@ https://183.giatvcdn.com/ssh101/ssh101/onetvkomall/chunks.m3u8
 http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 #EXTINF:-1  tvg-name="Qatar Quran Kareem" tvg-logo="https://i.postimg.cc/J4NBWn2c/Qatar-Quran.png" group-title="ئاینی",Qatar Quran Kareem
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
-#EXTINF:-1  tvg-name="KANI tV " tvg-logo="" group-title="کوردستان",KANI tV
+#EXTINF:-1  tvg-name="KANI tV " tvg-logo="" group-title="ئاینی",KANI tV
 http://iptvtree.net:8080/Javamicro/0481fbb702/24480
+#EXTINF:-1  tvg-name="Xabir TV" tvg-logo="" group-title="ئاینی",Xabir TV
+http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts
 #EXTINF:-1  tvg-name="Bahrain QURAN" tvg-logo="https://www.bahrainlogos.com/logos/isa-quran-centre/isa-quran-centre-logo-variation-2.svg?v=aad197e1-745e-4ae9-b9d1-ca14f3672ce9" group-title="ئاینی",Bahrain QURAN
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w1615777052_b2487000.m3u8
 #EXTINF:-1  tvg-name="FARMUDA TV" tvg-logo="https://i.postimg.cc/1X0NHMKY/Farmuda-200.jpg" group-title="ئاینی",FARMUDA TV
