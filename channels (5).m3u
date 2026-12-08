@@ -35,10 +35,10 @@ https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
 http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8
 #EXTINF:-1  tvg-name="Kurdistan tv" tvg-logo="https://i.postimg.cc/7YMmrdT6/Kurdistan-tv-200.png" group-title="کوردستان",Kurdistan tv
 https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/chunklist_w390183847.m3u8
-#EXTINF:-1  tvg-name="Halabja" tvg-logo="https://i.postimg.cc/L81sTGF3/Halabja-200.jpg" group-title="کوردستان",‌Halabja
-http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
 #EXTINF:-1  tvg-name="TV Sunnat" tvg-logo="https://i.postimg.cc/tJ86GYsr/tvsunnat.jpg" group-title="کوردستان",TV Sunnat
 https://sunnattv.radiosunnat.net/live/rsunnat/index.m3u8
+#EXTINF:-1  tvg-name="FAMILY RAPARIN" tvg-logo="https://i.postimg.cc/Y99FJCpQ/886083675-122339466398080359-7198800941029124428-n-avif-stp-dst-jpg-tt6-cstp-mx2048x1452-ctp-p480x48.jpg" group-title="کوردستان",FAMILY RAPARIN
+https://tinyurl.com/7853088
 #EXTINF:-1  tvg-name="MIHRAB" tvg-logo="https://i.postimg.cc/Kz8yttS7/Mihrab-200.png" group-title="کوردستان",MIHRAB
 http://baskhd.ddns.net:40/live/MihrabTV/playlist.m3u8
 #EXTINF:-1  tvg-name="SHAR TV" tvg-logo="https://i.postimg.cc/t4sZNVyj/Shar-tv-200.jpg" group-title="کوردستان",SHAR TV
@@ -65,22 +65,28 @@ http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8
 https://app-live.org/live/3268334b/index.m3u8
 #EXTINF:-1  tvg-name="A.Amozhgary" tvg-logo="https://i.postimg.cc/269NG3rs/Amozhgary-200.png" group-title="کوردستان",A.Amozhgary
 https://app-live.org/live/a267c1b3/index.m3u8
+#EXTINF:-1  tvg-name="Kelga TV" tvg-logo="https://postimg.cc/yk9vM4K3" group-title="کوردستان",Kelga TV
+https://shorturl.at/nSRmK
 #EXTINF:-1  tvg-name="islam wtar" tvg-logo="" group-title="کوردستان",islam wtar
 http://iptvtree.net:8080/Javamicro/0481fbb702/300722
+#EXTINF:-1  tvg-name="Halabja" tvg-logo="https://i.postimg.cc/L81sTGF3/Halabja-200.jpg" group-title="کوردستان",‌Halabja
+http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
 #EXTINF:-1  tvg-name="test" tvg-logo="" group-title="کوردستان",test
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
 #EXTINF:-1  tvg-name="istar QURAN" tvg-logo="" group-title="کوردستان",istar QURAN
 https://183.giatvcdn.com/giatv/giatv-istar_halabja88/istar_halabja88/chunks.m3u8
 #EXTINF:-1  tvg-name="Babolly" tvg-logo="https://i.postimg.cc/4d2fwCM4/channels4-profile.jpg" group-title="کوردستان",Babolly
 http://iptvtree.net:8080/Javamicro/0481fbb702/300700
-#EXTINF:-1  tvg-name="LD AZHIN" tvg-logo="" group-title="کوردستان",LD AZHIN
-http://hmaptapy.msostvip.com/Q9J6CGHY/2RP6JV6A/98935
+#EXTINF:-1  tvg-name="Raman HD" tvg-logo="" group-title="کوردستان",Raman HD
+https://shorturl.at/q9AnU
+#EXTINF:-1  tvg-name="Nishtimani MN" tvg-logo="" group-title="کوردستان",Nishtmani MN
+http://familyplus.me:8080/live/32741457279124/72527616189843/987508.ts
 #EXTINF:-1  tvg-name="Kurdana" tvg-logo="https://i.postimg.cc/SNGyXftC/kurdana.jpg" group-title="کوردستان",Kurdana
 http://185.95.184.33:25461/11787/2486/131
 #EXTINF:-1  tvg-name="Znar" tvg-logo="https://i.postimg.cc/9XZJkz9V/znar.jpg" group-title="کوردستان",Znar
-http://iptvtree.net:8080/Javamicro/0481fbb702/286806
+https://shorturl.at/LRBjT
 #EXTINF:-1  tvg-name="ZED" tvg-logo="https://i.postimg.cc/SNGVy5D4/zed.png" group-title="کوردستان",ZED
-http://iptvtree.net:8080/Javamicro/0481fbb702/14899
+https://shorturl.at/MTD1U
 #EXTINF:-1  tvg-name="ZED +" tvg-logo="https://i.postimg.cc/JnJcSdGS/zed.png" group-title="کوردستان",ZED +
 http://iptvtree.net:8080/Javamicro/0481fbb702/300772
 #EXTINF:-1  tvg-name="BMC TV" tvg-logo="https://i.postimg.cc/GtcVv2Rm/bmc.png" group-title="کوردستان",BMC TV
@@ -453,6 +459,8 @@ http://iptvtree.net:8080/Javamicro/0481fbb702/29310
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/ST_MENA_NEXT_1080p.m3u8?pkg_media=video&pkg_alone=1&pkg_hm=r9p2hjipmw2kl.m3u8
 #EXTINF:-1  tvg-name="NIGA Kids" tvg-logo="https://i.postimg.cc/brqb5bGS/niga-kids.png" group-title="مناڵان",NIGA Kids
 http://kcstream.ddns.net:1935/kurdcell/nigakids/playlist.m3u8
+#EXTINF:-1  tvg-name="RENG Kids" tvg-logo="" group-title="مناڵان",RENG Kids
+http://familyplus.me:8080/live/32741457279124/72527616189843/298993.ts
 #EXTINF:-1  tvg-name="test" tvg-logo="" group-title="مناڵان",test
 https://183.giatvcdn.com/ssh101/ssh101/onekids4k/chunks.m3u8
 #EXTINF:-1  tvg-name="Wanasah" tvg-logo="" group-title="مناڵان",Wanasah
@@ -572,31 +580,31 @@ https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/a
 #EXTINF:-1  tvg-name="IRIB 4K UHD" tvg-logo="https://cdn.corenexis.com/f/p5lOsjCuhWc.png" group-title="وەرزشی",IRIB 4K UHD
 https://live-aburayhan1113.telewebion.ir/ek/faratar/live/720p/index.m3u8
 #EXTINF:-1  tvg-name="ALWAN SPORT 1" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 1
-http://familyplus.me:8080/live/32741457279124/72527616189843/829083.ts
+https://tinyurl.com/7687345509
 #EXTINF:-1  tvg-name="ALWAN SPORT 2" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 2
-http://familyplus.me:8080/live/32741457279124/72527616189843/829084.ts
+https://tinyurl.com/6583752334
 #EXTINF:-1  tvg-name="ALWAN SPORT 3" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 3
-http://familyplus.me:8080/live/32741457279124/72527616189843/829085.ts
+https://tinyurl.com/8474956328209
 #EXTINF:-1  tvg-name="ALWAN SPORT 4" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 4
-http://familyplus.me:8080/live/32741457279124/72527616189843/829086.ts
+https://tinyurl.com/onesmarttv374893478937
 #EXTINF:-1  tvg-name="ALWAN SPORT 5" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 5
-http://familyplus.me:8080/live/32741457279124/72527616189843/829087.ts
+https://tinyurl.com/onesmarttv3498698
 #EXTINF:-1  tvg-name="ALWAN SPORT 6" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 6
-http://familyplus.me:8080/live/32741457279124/72527616189843/829088.ts
+https://tinyurl.com/onesmarttv7668353
 #EXTINF:-1  tvg-name="ALWAN SPORT 7" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 7
-http://familyplus.me:8080/live/32741457279124/72527616189843/921302.ts
+https://tinyurl.com/onesmarttv6509995
 #EXTINF:-1  tvg-name="ALWAN SPORT 8" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 8
-http://familyplus.me:8080/live/32741457279124/72527616189843/921303.ts
+https://tinyurl.com/onesmarttv1235416
 #EXTINF:-1  tvg-name="ALWAN SPORT 9" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 9
-http://familyplus.me:8080/live/32741457279124/72527616189843/921304.ts
+https://tinyurl.com/onesmarttv65432
 #EXTINF:-1  tvg-name="ALWAN SPORT 10" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 10
-http://familyplus.me:8080/live/32741457279124/72527616189843/921305.ts
+https://tinyurl.com/onesmarttv091234
 #EXTINF:-1  tvg-name="ALWAN SPORT F1" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT F1
-http://familyplus.me:8080/live/32741457279124/72527616189843/924632.ts
+https://tinyurl.com/onesmarttv647q3463
 #EXTINF:-1  tvg-name="ALWAN SPORT UFC" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT UFC
-http://familyplus.me:8080/live/32741457279124/72527616189843/924629.ts
+https://tinyurl.com/onesmarttv87654
 #EXTINF:-1  tvg-name="ALWAN SPORT WWE" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT WWE
-http://familyplus.me:8080/live/32741457279124/72527616189843/924633.ts
+https://tinyurl.com/onesmarttv74652
 #EXTINF:-1  tvg-name="AD SPORT 1" tvg-logo="https://i.postimg.cc/tTyKBgtp/abu-dhabi-sports-logo-png-seeklogo-501123.png" group-title="وەرزشی",AD SPORT 1
 http://iptvch.com:2082/LaithMohamed12/2FnpB3yGgtSk/311871
 #EXTINF:-1  tvg-name="AD SPORT 2" tvg-logo="https://i.postimg.cc/tTyKBgtp/abu-dhabi-sports-logo-png-seeklogo-501123.png" group-title="وەرزشی",AD SPORT 2
