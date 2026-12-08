@@ -28,7 +28,7 @@ http://hmaptapy.msostvip.com/Q9J6CGHY/2RP6JV6A/102497
 #EXTINF:-1  tvg-name="Komall TV" tvg-logo="https://i.postimg.cc/FH9bFDWZ/komal.png" group-title="کوردستان",Komall TV
 https://183.giatvcdn.com/ssh101/ssh101/onetvkomall/chunks.m3u8
 #EXTINF:-1  tvg-name="Komall Raparin" tvg-logo="https://i.postimg.cc/FH9bFDWZ/komal.png" group-title="کوردستان",Komall Raparin
-http://tanbieh.com:80/110366811170D/162411098190gH/355020
+http://familyplus.me:8080/live/32741457279124/72527616189843/800804.ts
 #EXTINF:-1  tvg-name="Payam" tvg-logo="https://i.postimg.cc/MpBZG0qv/Payam_tv_200.jpg" group-title="کوردستان",Payam
 https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
 #EXTINF:-1  tvg-name="KHAK TV" tvg-logo="https://i.postimg.cc/3Jd6JrTN/xak-tv_200.png" group-title="کوردستان",KHAK TV
@@ -120,11 +120,11 @@ https://live-aburayhan1103.telewebion.net/ek/kordestan/live/playlist.m3u8
 #EXTINF:-1  tvg-name="TRT Kurdi" tvg-logo="https://i.postimg.cc/SKy2w03W/TRT-Kurdi-200.png" group-title="کوردستان",TRT Kurdi
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1  tvg-name="Kalapur" tvg-logo="https://i.postimg.cc/nLt2GVGN/496255446-1144041494402484-8735964097426727098-n-jpg-stp-dst-jpg-tt6-cstp-mx2000x2000-ctp-s2000x2000.jpg" group-title="کوردستان",Kalapur
-http://hmaptapy.msostvip.com:80/Q9J6CGHY/2RP6JV6A/19092
+http://familyplus.me:8080/live/32741457279124/72527616189843/363531.ts
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="کوردستان",NRT SPORT
 http://185.95.184.33:25461/11787/2486/167
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="کوردستان",AVA SPORT
-http://lol.bz/bK2yybqf/hQSD4UY/932000
+http://familyplus.me:8080/live/32741457279124/72527616189843/752031.ts
 #EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="کوردستان",AVA SPORT 2
 http://185.95.184.33:25461/11787/2486/4690
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="کوردستان",ASTERA SPORT
@@ -490,7 +490,7 @@ https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="وەرزشی",NRT SPORT
 http://185.95.184.33:25461/11787/2486/167
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="وەرزشی",AVA SPORT
-http://lol.bz/bK2yybqf/hQSD4UY/932000
+http://familyplus.me:8080/live/32741457279124/72527616189843/752031.ts
 #EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="وەرزشی",AVA SPORT 2
 http://185.95.184.33:25461/11787/2486/4690
 #EXTINF:-1  tvg-name="Thamanyah 1 " tvg-logo="https://i.postimg.cc/gjGpZQhV/Screenshot-9-7-2026-1739-www-bing-com.jpg" group-title="وەرزشی",Thamanyah 1 4K
@@ -502,9 +502,9 @@ https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1  tvg-name="beIN SPORTS GLOBAL" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN SPORTS GLOBAL
 http://falcon-sa.xyz:80/12345678/87654321/212311
 #EXTINF:-1  tvg-name="beIN SPORTS 4K/UHD" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN SPORTS 4K/UHD
-http://195.128.27.253/548607065148/955372318450/2627418.ts
+http://familyplus.me:8080/live/32741457279124/72527616189843/1017027.ts
 #EXTINF:-1  tvg-name="beIN Sports 1 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 1
-http://8k.lol:80/19765982173986/15908418752697/615104
+http://familyplus.me:8080/live/32741457279124/72527616189843/1017026.ts
 #EXTINF:-1  tvg-name="beIN Sports 2 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 2
 http://8k.lol:80/19765982173986/15908418752697/615105
 #EXTINF:-1  tvg-name="beIN Sports 3 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 3
@@ -662,7 +662,7 @@ http://8k.lol:80/19765982173986/15908418752697/279441
 #EXTINF:-1  tvg-name="BBC EARTH" tvg-logo="" group-title="دۆکیمێنتاری",BBC EARTH
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/480p-en-cc/index.m3u8
 #EXTINF:-1  tvg-name="One World" tvg-logo="" group-title="دۆکیمێنتاری",One World
-http://iptvtree.net:8080/Javamicro/0481fbb702/300756
+http://familyplus.me:8080/live/32741457279124/72527616189843/329626.ts
 #EXTINF:-1  tvg-name="K24 Docu" tvg-logo="" group-title="دۆکیمێنتاری",K24 Docu
 http://max4kcdn.com:8080/live/5161699711/3840575058/141597.m3u8
 #EXTINF:-1 tvg-name="RENG Docu" tvg-logo="https://i.postimg.cc/RVpDb3WG/reng-documentary-1.png" group-title="دۆکیمێنتاری",RENG Docu
@@ -672,7 +672,7 @@ https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8
 #EXTINF:-1 tvg-name="WILD EARTH" tvg-logo="" group-title="دۆکیمێنتاری",WILD EARTH
 https://dqga3jatxofgx.cloudfront.net/WildEarth480.m3u8
 #EXTINF:-1 tvg-name="ASTERA Docu" tvg-logo="" group-title="دۆکیمێنتاری",ASTERA Docu
-http://silka.m3um9xplus.org:2052/live/88577072662804/15518509928643/601479.ts
+http://familyplus.me:8080/live/32741457279124/72527616189843/74755.ts
 #EXTINF:-1  tvg-name="Oman Dokumentary" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/60b5da80cd.png" group-title="دۆکیمێنتاری",Oman Documentary
 https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist_b900000_t64NDgwcA==.m3u8
 #EXTINF:-1 tvg-name="TRT Belgesel" tvg-logo="https://i.imgur.com/MGO87pe.png" tvg-id="TRTBelgesel.tr" tvg-chno="8" tvg-country="TR" group-title="دۆکیمێنتاری",TRT Belgesel
