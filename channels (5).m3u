@@ -51,6 +51,8 @@ https://stream.forcaroo.com/stream/hls/desktop.m3u8
 http://iptvtree.net:8080/Javamicro/0481fbb702/147494
 #EXTINF:-1  tvg-name="UTV 2" tvg-logo="" group-title="کوردستان",UTV 2
 http://iptvtree.net:8080/Javamicro/0481fbb702/147357
+#EXTINF:-1  tvg-name="Xabir TV" tvg-logo="" group-title="کوردستان",Xabir TV
+http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts
 #EXTINF:-1  tvg-name="WAAR" tvg-logo="https://i.postimg.cc/8CfS5HB9/waar-200.jpg" group-title="کوردستان",WAAR
 https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
 #EXTINF:-1  tvg-name="Sahar Kurdish" tvg-logo="https://i.postimg.cc/9X70fTh0/9f24aee898e0da7a4880479d41777b76.jpg" group-title="کوردستان",Sahar Kurdish
