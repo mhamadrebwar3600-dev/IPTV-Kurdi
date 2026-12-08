@@ -20,7 +20,7 @@ https://183.giatvcdn.com/giatv/giatv-onekids/onekids/chunks.m3u8
 #EXTINF:-1  tvg-name="Kurdsat" tvg-logo="https://i.postimg.cc/90fFXvQh/Kurdsat-200.jpg" group-title="کوردستان",Kurdsat
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1  tvg-name="Rasan" tvg-logo="https://i.postimg.cc/7PQhn78j/rasan.png" group-title="کوردستان",Rasan
-http://8k.lol:80/19765982173986/15908418752697/898243
+http://familyplus.me:8080/live/32741457279124/72527616189843/1962.ts
 #EXTINF:-1  tvg-name="Ranya TV" tvg-logo="https://i.postimg.cc/Y9BJqRDT/ranyatv.jpg" group-title="کوردستان",Ranya TV
 https://ranyatv.avrstream.com/RanyaTV/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  tvg-name="PSHDAR TV" tvg-logo="https://i.postimg.cc/g2s7tqny/pshdar.jpg" group-title="کوردستان",PSHDAR TV
@@ -38,7 +38,7 @@ https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/chunklist_w39018384
 #EXTINF:-1  tvg-name="TV Sunnat" tvg-logo="https://i.postimg.cc/tJ86GYsr/tvsunnat.jpg" group-title="کوردستان",TV Sunnat
 https://sunnattv.radiosunnat.net/live/rsunnat/index.m3u8
 #EXTINF:-1  tvg-name="FAMILY RAPARIN" tvg-logo="https://i.postimg.cc/Y99FJCpQ/886083675-122339466398080359-7198800941029124428-n-avif-stp-dst-jpg-tt6-cstp-mx2048x1452-ctp-p480x48.jpg" group-title="کوردستان",FAMILY RAPARIN
-https://tinyurl.com/7853088
+http://familyplus.me:8080/live/32741457279124/72527616189843/207165.ts
 #EXTINF:-1  tvg-name="MIHRAB" tvg-logo="https://i.postimg.cc/Kz8yttS7/Mihrab-200.png" group-title="کوردستان",MIHRAB
 http://baskhd.ddns.net:40/live/MihrabTV/playlist.m3u8
 #EXTINF:-1  tvg-name="SHAR TV" tvg-logo="https://i.postimg.cc/t4sZNVyj/Shar-tv-200.jpg" group-title="کوردستان",SHAR TV
@@ -56,7 +56,7 @@ http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts
 #EXTINF:-1  tvg-name="WAAR" tvg-logo="https://i.postimg.cc/8CfS5HB9/waar-200.jpg" group-title="کوردستان",WAAR
 https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
 #EXTINF:-1  tvg-name="Sahar Kurdish" tvg-logo="https://i.postimg.cc/9X70fTh0/9f24aee898e0da7a4880479d41777b76.jpg" group-title="کوردستان",Sahar Kurdish
-http://vip01.ddns.us:80/M3MXODWLN1/WQZQLBYLRM/8852
+http://familyplus.me:8080/live/32741457279124/72527616189843/363525.ts
 #EXTINF:-1  tvg-name="Dangi Quran-Slemani" tvg-logo="https://i.postimg.cc/DyNY10yX/dangi-quran.png" group-title="کوردستان",Dangi Quran-Slemani
 https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
 #EXTINF:-1  tvg-name="Soran Entertainment" tvg-logo="https://i.postimg.cc/hvvhPYMx/Soran-Entertaintment-200.jpg" group-title="کوردستان",Soran Entertainment
@@ -248,7 +248,7 @@ https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-name="Ranya City" tvg-logo="https://i.postimg.cc/RCYthQb8/OIP-(1).jpg" group-title="کوردستان",Ranya City
 https://avr.host247.net/Ranya/RanyaCity/playlist.m3u8
 #EXTINF:-1  tvg-name="Sahar Kurdish" tvg-logo="https://i.postimg.cc/9X70fTh0/9f24aee898e0da7a4880479d41777b76.jpg" group-title="کوردستان",Sahar Kurdish
-http://185.95.184.33:25461/11787/2486/185
+http://familyplus.me:8080/live/32741457279124/72527616189843/363525.ts
 #EXTINF:-1  tvg-name="FARMUDA TV" tvg-logo="https://i.postimg.cc/1X0NHMKY/Farmuda-200.jpg" group-title="کوردستان",FARMUDA TV
 http://kcstream.ddns.net:1935/kurdcell/asosport/playlist.m3u8
 #EXTINF:-1  tvg-name="Hormzyar" tvg-logo="https://i.postimg.cc/sXnQ7PYr/att-mh-CJm-Zm-Wdwh9a-Iws-NTYHCu-Ug15F97v-UAHd-QJnq0j-Nw-U.jpg" group-title="کوردستان",Hormzyar
