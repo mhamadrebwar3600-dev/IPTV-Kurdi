@@ -133,9 +133,9 @@ https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1  tvg-name="Kalapur" tvg-logo="https://i.postimg.cc/nLt2GVGN/496255446-1144041494402484-8735964097426727098-n-jpg-stp-dst-jpg-tt6-cstp-mx2000x2000-ctp-s2000x2000.jpg" group-title="کوردستان",Kalapur
 http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/243475
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="کوردستان",NRT SPORT
-http://familyplus.me:8080/live/32741457279124/72527616189843/752090.ts
+http://rahmmax.org:2052/live/29938654291415/49071921116498/601396.ts
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="کوردستان",AVA SPORT
-http://edge01.cdn.omxx.net/live/ku/ku/unit/Ava_Sport/index.m3u8
+http://rahmmax.org:2052/live/29938654291415/49071921116498/601394.ts
 #EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="کوردستان",AVA SPORT 2
 http://185.95.184.33:25461/11787/2486/4690
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="کوردستان",ASTERA SPORT
@@ -503,9 +503,9 @@ https://zindikurmanci.zaroktv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1  tvg-name="trtcocuk" tvg-logo="https://i.postimg.cc/j5HprcXp/TRT-Chuchak-200.png" group-title="مناڵان",TRT cocuk
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="وەرزشی",NRT SPORT
-http://familyplus.me:8080/live/32741457279124/72527616189843/752090.ts
+http://rahmmax.org:2052/live/29938654291415/49071921116498/601396.ts
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="وەرزشی",AVA SPORT
-http://edge01.cdn.omxx.net/live/ku/ku/unit/Ava_Sport/index.m3u8
+http://rahmmax.org:2052/live/29938654291415/49071921116498/601394.ts
 #EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="وەرزشی",AVA SPORT 2
 http://185.95.184.33:25461/11787/2486/4690
 #EXTINF:-1  tvg-name="Thamanyah 1 " tvg-logo="https://i.postimg.cc/gjGpZQhV/Screenshot-9-7-2026-1739-www-bing-com.jpg" group-title="وەرزشی",Thamanyah 1 4K
@@ -514,32 +514,6 @@ http://185.95.184.33:25461/11787/2486/5588
 http://my.atrupo4k.com:8080/04:b9:e3:c1:d7:a5/nHjGcsRUzopUXrh/236892
 #EXTINF:-1  tvg-name="IRAQIA SPORT" tvg-logo="https://i.postimg.cc/SxCgBs3J/iraq-sport.png" group-title="وەرزشی",IRAQIA SPORT
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
-#EXTINF:-1  tvg-name="beIN SPORTS NEWS" tvg-logo="https://assets.bein.com/bmg/2022/11/NEWS_Channel_Full_Color.jpg" group-title="بین سپۆرت",beIN SPORTS NEWS
-http://familyplus.me:8080/live/32741457279124/72527616189843/1017029.ts
-#EXTINF:-1  tvg-name="beIN SPORTS GLOBAL" tvg-logo="https://mms.businesswire.com/media/20210331005893/en/868663/5/beIN_SPORTS_Logo_POS_RGB.jpg?download=1" group-title="بین سپۆرت",beIN SPORTS GLOBAL
-http://falcon-sa.xyz:80/12345678/87654321/212311
-#EXTINF:-1  tvg-name="beIN SPORTS 4K/UHD" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN SPORTS 4K/UHD
-http://familyplus.me:8080/live/32741457279124/72527616189843/1017027.ts
-#EXTINF:-1  tvg-name="beIN Sports 1 4K" tvg-logo="https://cms.cignal.tv/Upload/Images/BeIn-1.png" group-title="بین سپۆرت",beIN Sports 1
-http://8k.lol:80/19765982173986/15908418752697/615104
-#EXTINF:-1  tvg-name="beIN Sports 2 4K" tvg-logo="https://cms.cignal.tv/Upload/Images/BeIn-2.png" group-title="بین سپۆرت",beIN Sports 2
-http://8k.lol:80/19765982173986/15908418752697/615105
-#EXTINF:-1  tvg-name="beIN Sports 3 4K" tvg-logo="https://cms.cignal.tv/Upload/Images/BeIn-3.png" group-title="بین سپۆرت",beIN Sports 3
-http://8k.lol:80/19765982173986/15908418752697/615106
-#EXTINF:-1  tvg-name="beIN Sports 4 4K" tvg-logo="https://th.bing.com/th/id/R.8aa0e43cf4e35fba1a951ece16bb7640?rik=zwrMzoBMqxGtjA&pid=ImgRaw&r=0" group-title="بین سپۆرت",beIN Sports 4
-http://8k.lol:80/19765982173986/15908418752697/615107
-#EXTINF:-1  tvg-name="beIN Sports 5 4K" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch645_425_305" group-title="بین سپۆرت",beIN Sports 5
-http://8k.lol:80/19765982173986/15908418752697/615108
-#EXTINF:-1  tvg-name="beIN Sports 6 4K" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch646_425_305" group-title="بین سپۆرت",beIN Sports 6
-http://8k.lol:80/19765982173986/15908418752697/615109
-#EXTINF:-1  tvg-name="beIN Sports 7 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 7
-http://8k.lol:80/19765982173986/15908418752697/405942
-#EXTINF:-1  tvg-name="beIN Sports 8 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 8
-http://8k.lol:80/19765982173986/15908418752697/405943
-#EXTINF:-1  tvg-name="beIN Sports 9 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 9
-http://8k.lol:80/19765982173986/15908418752697/405944
-#EXTINF:-1  tvg-name="b-sports xtra" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",b-sports xtra
-https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="وەرزشی",ASTERA SPORT
 http://iptvtree.net:8080/Javamicro/0481fbb702/147456
 #EXTINF:-1  tvg-name="LD SPORT" tvg-logo="https://i.postimg.cc/dV5htRzX/images-(2).jpg" group-title="وەرزشی",LD SPORT
@@ -588,32 +562,6 @@ https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspanish-rakutenes/playlist.m3u8
 #EXTINF:-1  tvg-name="IRIB 4K UHD" tvg-logo="https://cdn.corenexis.com/f/p5lOsjCuhWc.png" group-title="وەرزشی",IRIB 4K UHD
 https://live-aburayhan1113.telewebion.ir/ek/faratar/live/720p/index.m3u8
-#EXTINF:-1  tvg-name="ALWAN SPORT 1" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 1
-http://familyplus.me:8080/live/32741457279124/72527616189843/829083.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT 2" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 2
-http://familyplus.me:8080/live/32741457279124/72527616189843/829084.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT 3" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 3
-http://familyplus.me:8080/live/32741457279124/72527616189843/829085.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT 4" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 4
-http://familyplus.me:8080/live/32741457279124/72527616189843/829086.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT 5" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 5
-http://familyplus.me:8080/live/32741457279124/72527616189843/829087.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT 6" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 6
-http://familyplus.me:8080/live/32741457279124/72527616189843/829088.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT 7" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 7
-http://familyplus.me:8080/live/32741457279124/72527616189843/921302.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT 8" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 8
-http://familyplus.me:8080/live/32741457279124/72527616189843/921303.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT 9" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 9
-http://familyplus.me:8080/live/32741457279124/72527616189843/921304.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT 10" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 10
-http://familyplus.me:8080/live/32741457279124/72527616189843/921305.ts
-#EXTINF:-1  tvg-name="ALWAN SPORT F1" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT F1
-https://tinyurl.com/onesmarttv647q3463
-#EXTINF:-1  tvg-name="ALWAN SPORT UFC" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT UFC
-https://tinyurl.com/onesmarttv87654
-#EXTINF:-1  tvg-name="ALWAN SPORT WWE" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT WWE
-https://tinyurl.com/onesmarttv74652
 #EXTINF:-1  tvg-name="AD SPORT 1" tvg-logo="https://i.postimg.cc/tTyKBgtp/abu-dhabi-sports-logo-png-seeklogo-501123.png" group-title="وەرزشی",AD SPORT 1
 http://iptvch.com:2082/LaithMohamed12/2FnpB3yGgtSk/311871
 #EXTINF:-1  tvg-name="AD SPORT 2" tvg-logo="https://i.postimg.cc/tTyKBgtp/abu-dhabi-sports-logo-png-seeklogo-501123.png" group-title="وەرزشی",AD SPORT 2
@@ -670,6 +618,58 @@ http://23.237.104.106:8080/DAZN_5/tracks-v1a1/mono.m3u8
 http://mmn.mypsx.net:1935/live/mmnhdsport/playlist.m3u8
 #EXTINF:-1  tvg-name="Gawher SPORT" tvg-logo="https://i.postimg.cc/m2GRwH6q/Gawher-sport-200.png" group-title="وەرزشی",Gawher SPORT
 https://cdn.karwan.tv/gewher-sport/index.m3u8
+#EXTINF:-1  tvg-name="beIN SPORTS NEWS" tvg-logo="https://assets.bein.com/bmg/2022/11/NEWS_Channel_Full_Color.jpg" group-title="بین سپۆرت",beIN SPORTS NEWS
+http://familyplus.me:8080/live/32741457279124/72527616189843/1017029.ts
+#EXTINF:-1  tvg-name="beIN SPORTS GLOBAL" tvg-logo="https://mms.businesswire.com/media/20210331005893/en/868663/5/beIN_SPORTS_Logo_POS_RGB.jpg?download=1" group-title="بین سپۆرت",beIN SPORTS GLOBAL
+http://falcon-sa.xyz:80/12345678/87654321/212311
+#EXTINF:-1  tvg-name="beIN SPORTS 4K/UHD" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN SPORTS 4K/UHD
+http://familyplus.me:8080/live/32741457279124/72527616189843/1017027.ts
+#EXTINF:-1  tvg-name="beIN Sports 1 4K" tvg-logo="https://cms.cignal.tv/Upload/Images/BeIn-1.png" group-title="بین سپۆرت",beIN Sports 1
+http://8k.lol:80/19765982173986/15908418752697/615104
+#EXTINF:-1  tvg-name="beIN Sports 2 4K" tvg-logo="https://cms.cignal.tv/Upload/Images/BeIn-2.png" group-title="بین سپۆرت",beIN Sports 2
+http://8k.lol:80/19765982173986/15908418752697/615105
+#EXTINF:-1  tvg-name="beIN Sports 3 4K" tvg-logo="https://cms.cignal.tv/Upload/Images/BeIn-3.png" group-title="بین سپۆرت",beIN Sports 3
+http://8k.lol:80/19765982173986/15908418752697/615106
+#EXTINF:-1  tvg-name="beIN Sports 4 4K" tvg-logo="https://th.bing.com/th/id/R.8aa0e43cf4e35fba1a951ece16bb7640?rik=zwrMzoBMqxGtjA&pid=ImgRaw&r=0" group-title="بین سپۆرت",beIN Sports 4
+http://8k.lol:80/19765982173986/15908418752697/615107
+#EXTINF:-1  tvg-name="beIN Sports 5 4K" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch645_425_305" group-title="بین سپۆرت",beIN Sports 5
+http://8k.lol:80/19765982173986/15908418752697/615108
+#EXTINF:-1  tvg-name="beIN Sports 6 4K" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch646_425_305" group-title="بین سپۆرت",beIN Sports 6
+http://8k.lol:80/19765982173986/15908418752697/615109
+#EXTINF:-1  tvg-name="beIN Sports 7 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 7
+http://8k.lol:80/19765982173986/15908418752697/405942
+#EXTINF:-1  tvg-name="beIN Sports 8 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 8
+http://8k.lol:80/19765982173986/15908418752697/405943
+#EXTINF:-1  tvg-name="beIN Sports 9 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",beIN Sports 9
+http://8k.lol:80/19765982173986/15908418752697/405944
+#EXTINF:-1  tvg-name="b-sports xtra" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="بین سپۆرت",b-sports xtra
+https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1  tvg-name="ALWAN SPORT 1" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 1
+http://familyplus.me:8080/live/32741457279124/72527616189843/829083.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT 2" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 2
+http://familyplus.me:8080/live/32741457279124/72527616189843/829084.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT 3" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 3
+http://familyplus.me:8080/live/32741457279124/72527616189843/829085.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT 4" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 4
+http://familyplus.me:8080/live/32741457279124/72527616189843/829086.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT 5" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 5
+http://familyplus.me:8080/live/32741457279124/72527616189843/829087.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT 6" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 6
+http://familyplus.me:8080/live/32741457279124/72527616189843/829088.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT 7" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 7
+http://familyplus.me:8080/live/32741457279124/72527616189843/921302.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT 8" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 8
+http://familyplus.me:8080/live/32741457279124/72527616189843/921303.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT 9" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 9
+http://familyplus.me:8080/live/32741457279124/72527616189843/921304.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT 10" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT 10
+http://familyplus.me:8080/live/32741457279124/72527616189843/921305.ts
+#EXTINF:-1  tvg-name="ALWAN SPORT F1" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT F1
+https://tinyurl.com/onesmarttv647q3463
+#EXTINF:-1  tvg-name="ALWAN SPORT UFC" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT UFC
+https://tinyurl.com/onesmarttv87654
+#EXTINF:-1  tvg-name="ALWAN SPORT WWE" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="ئەلوان سپۆرت",ALWAN SPORT WWE
+https://tinyurl.com/onesmarttv74652
 #EXTINF:-1  tvg-name="National Geographic ABU DHABI" tvg-logo="https://i.postimg.cc/T2F56N5L/National-geographic-200.png" group-title="دۆکیمێنتاری",National Geographic ABU DHABI
 http://tvtop4k.pro:80/7561512170/5952254616/595709
 #EXTINF:-1  tvg-name="National Geographic" tvg-logo="https://i.postimg.cc/T2F56N5L/National-geographic-200.png" group-title="دۆکیمێنتاری",National Geographic
