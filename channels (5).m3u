@@ -50,9 +50,9 @@ http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 #EXTINF:-1  tvg-name="Peshang" tvg-logo="https://i.postimg.cc/bdXGsDGJ/JVjn-VFh.jpg" group-title="کوردستان",Peshang
 https://stream.forcaroo.com/stream/hls/desktop.m3u8
 #EXTINF:-1  tvg-name="UTV" tvg-logo="https://utvhawler.net/images/logo.png" group-title="کوردستان",UTV 
-http://iptvtree.net:8080/Javamicro/0481fbb702/147494
+https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8
 #EXTINF:-1  tvg-name="UTV 2" tvg-logo="" group-title="کوردستان",UTV 2
-http://iptvtree.net:8080/Javamicro/0481fbb702/147357
+https://183.giatvcdn.com/giatv/giatv-utv2_h88ottplayer/utv2_h88ottplayer/chunks.m3u8
 #EXTINF:-1  tvg-name="Xabir TV" tvg-logo="" group-title="کوردستان",Xabir TV
 http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts
 #EXTINF:-1  tvg-name="WAAR" tvg-logo="https://i.postimg.cc/8CfS5HB9/waar-200.jpg" group-title="کوردستان",WAAR
@@ -61,6 +61,8 @@ https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarme
 http://iboli.2223435.xyz:8080/971502555417/362969097728/504306
 #EXTINF:-1  tvg-name="Dangi Quran-Slemani" tvg-logo="https://i.postimg.cc/DyNY10yX/dangi-quran.png" group-title="کوردستان",Dangi Quran-Slemani
 https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
+#EXTINF:-1  tvg-name="Shar Quran" tvg-logo="" group-title="کوردستان",Shar Quran
+https://183.giatvcdn.com/giatv/giatv-sharqurantv/sharqurantv/playlist.m3u8
 #EXTINF:-1  tvg-name="Soran Entertainment" tvg-logo="https://i.postimg.cc/hvvhPYMx/Soran-Entertaintment-200.jpg" group-title="کوردستان",Soran Entertainment
 http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8
 #EXTINF:-1  tvg-name="Amozhgary" tvg-logo="https://i.postimg.cc/269NG3rs/Amozhgary-200.png" group-title="کوردستان",Amozhgary
