@@ -51,7 +51,7 @@ http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 https://stream.forcaroo.com/stream/hls/desktop.m3u8
 #EXTINF:-1  tvg-name="UTV" tvg-logo="https://utvhawler.net/images/logo.png" group-title="کوردستان",UTV 
 https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8
-#EXTINF:-1  tvg-name="UTV 2" tvg-logo="" group-title="کوردستان",UTV 2
+#EXTINF:-1  tvg-name="UTV 2" tvg-logo="https://i.postimg.cc/pXtsqpvT/Gemini-Generated-Image-701f3d735efc7166.jpg" group-title="کوردستان",UTV 2
 https://183.giatvcdn.com/giatv/giatv-utv2_h88ottplayer/utv2_h88ottplayer/chunks.m3u8
 #EXTINF:-1  tvg-name="Xabir TV" tvg-logo="" group-title="کوردستان",Xabir TV
 http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts
