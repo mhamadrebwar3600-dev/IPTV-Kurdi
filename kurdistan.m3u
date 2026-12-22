@@ -723,6 +723,44 @@ https://rpn.bozztv.com/gfaith/gfaith-amazing/tracks-v1a1/mono.m3u8
 http://iptv.prosto.tv:7000/ch93/video.m3u8
 #EXTINF:-1  tvg-name="WildEarth" tvg-logo="https://i.postimg.cc/XY9JzCtm/Wild-earth-hd-200.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",WildEarth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1  tvg-name="NewLain Movies" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",NewLain Movies
+http://s21tv.co:2082/893963693051/bHksg68fWnri8/807695
+#EXTINF:-1  tvg-name="NewLain Drama" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",NewLain Drama
+http://iptvtree.net:8080/Javamicro/0481fbb702/300748
+#EXTINF:-1  tvg-name="NewLain Bollywood" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",NewLain Bollywood
+http://iptvtree.net:8080/Javamicro/0481fbb702/300747
+#EXTINF:-1  tvg-name="Kurdciname Action" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",Kurdciname Action
+http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/63871
+#EXTINF:-1  tvg-name="beIN MOVIES 1 PREMIERE" tvg-logo="https://i.postimg.cc/YSwThrzw/Bein-movies-1.png" group-title="MOV | MOVIES - مۆڤیس",beIN MOVIES 1 PREMIERE
+http://8k.lol:80/19765982173986/15908418752697/279424
+#EXTINF:-1  tvg-name="beIN MOVIES 2 ACTION" tvg-logo="https://i.postimg.cc/YSwThrzw/Bein-movies-1.png" group-title="MOV | MOVIES - مۆڤیس",beIN MOVIES 2 ACTION
+http://8k.lol:80/19765982173986/15908418752697/279425
+#EXTINF:-1  tvg-name="beIN MOVIES 3 DRAMA" tvg-logo="https://i.postimg.cc/YSwThrzw/Bein-movies-1.png" group-title="MOV | MOVIES - مۆڤیس",beIN MOVIES 3 DRAMA
+http://8k.lol:80/19765982173986/15908418752697/279426
+#EXTINF:-1  tvg-name="beIN MOVIES 4 FAMILY" tvg-logo="https://i.postimg.cc/YSwThrzw/Bein-movies-1.png" group-title="MOV | MOVIES - مۆڤیس",beIN MOVIES 4 FAMILY
+http://8k.lol:80/19765982173986/15908418752697/279427
+#EXTINF:-1  tvg-name="beIN SERIES 1" tvg-logo="https://i.postimg.cc/YSwThrzw/Bein-movies-1.png" group-title="MOV | MOVIES - مۆڤیس",beIN SERIES 1
+http://8k.lol:80/19765982173986/15908418752697/279428
+#EXTINF:-1  tvg-name="beIN SERIES 2" tvg-logo="https://i.postimg.cc/YSwThrzw/Bein-movies-1.png" group-title="MOV | MOVIES - مۆڤیس",beIN SERIES 2
+http://8k.lol:80/19765982173986/15908418752697/279429
+#EXTINF:-1  tvg-name="beIN DRAMA" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",beIN DRAMA
+http://8k.lol:80/19765982173986/15908418752697/279430
+#EXTINF:-1  tvg-name="Astera Movies" tvg-logo="https://cdn.corenexis.com/f/05hY7iOTUMb.png" group-title="MOV | MOVIES - مۆڤیس",Astera Movies
+http://iptvtree.net:8080/Javamicro/0481fbb702/193421
+#EXTINF:-1  tvg-name="Astera Family" tvg-logo="https://cdn.corenexis.com/f/Sfw2BbO523I.png" group-title="MOV | MOVIES - مۆڤیس",Astera Family
+http://iptvtree.net:8080/Javamicro/0481fbb702/147455
+#EXTINF:-1  tvg-name="Astera Show" tvg-logo="https://cdn.corenexis.com/f/J06dgjkb36E.png" group-title="MOV | MOVIES - مۆڤیس",Astera Show
+http://iptvtree.net:8080/Javamicro/0481fbb702/193422
+#EXTINF:-1  tvg-name="AVA Family" tvg-logo="https://i.postimg.cc/zfCKvKrz/ava-family-online.jpg" group-title="MOV | MOVIES - مۆڤیس",AVA Family
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1  tvg-name="AVA SERIES" tvg-logo="https://i.postimg.cc/zfCKvKrz/ava-family-online.jpg" group-title="MOV | MOVIES - مۆڤیس",AVA SERIES
+https://avaserieshls.wns.live/hls/stream.m3u8
+#EXTINF:-1  tvg-name="Barin Movies" tvg-logo="https://i.postimg.cc/pdML1k2b/Barin-Movie-200.jpg" group-title="MOV | MOVIES - مۆڤیس",Barin Movies
+http://baskhd.ddns.net:40/live//barinmovieSHD/mono.m3u8
+#EXTINF:-1  tvg-name="Bnar Movies" tvg-logo="https://i.postimg.cc/tg1Wzws9/Bnar-Movie-200.png" group-title="MOV | MOVIES - مۆڤیس",NEW Movies
+http://baskhd.ddns.net:40/live//bnarmovies/.bnartvhdsestmok.m3u8
+#EXTINF:-1  tvg-name="MMN MOVIES" tvg-logo="https://i.postimg.cc/6qDnghgD/MMN-Movies-200.png" group-title="MOV | MOVIES - مۆڤیس",MMN Movies
+http://mmn.mypsx.net:1935/live/mmnhdmovies/chunklist.m3u8
 #EXTINF:-1 tvg-id="MBC1.ae" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 1
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
 #EXTINF:-1 tvg-id="MBC1Egypt.eg" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 1 Egypt
@@ -951,3 +989,189 @@ https://cdnlive.presstv.ir/cdnlive/smil:cdnlive.smil/playlist.m3u8
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="IranPress" tvg-logo="https://i.imgur.com/Qrubr3v.png" tvg-id="IranPress.ir" tvg-chno="16" tvg-country="IR" group-title="IR | IRAN - ئێران",IranPress Ⓢ
 https://live1.presstv.ir/live/iranpress/index.m3u8
+#EXTINF:-1 tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" tvg-id="NHKWorldJapan.jp" tvg-chno="JCOM307" tvg-country="JP" group-title="CH | CHINE - چین",NHK WORLD JAPAN
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/uHU6Vc0.png" tvg-id="CCTV1.cn" tvg-chno="1" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-1 综合
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/6C9JEYt.png" tvg-id="CCTV2.cn" tvg-chno="2" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-2 财经
+http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-3 综艺" tvg-logo="https://i.imgur.com/Mh1N35D.png" tvg-id="CCTV3.cn" tvg-chno="3" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-3 综艺
+http://74.91.26.218:82/live/cctv3hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际（亚）" tvg-logo="https://i.imgur.com/ovUSVEQ.png" tvg-id="CCTV4Asia.cn" tvg-chno="4" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-4 中文国际（亚）
+http://74.91.26.218:82/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际（欧）" tvg-logo="https://i.imgur.com/kx8metk.png" tvg-id="CCTV4Europe.cn" tvg-chno="5" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-4 中文国际（欧）
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际（美）" tvg-logo="https://i.imgur.com/1TPiRqR.png" tvg-id="CCTV4America.cn" tvg-chno="6" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-4 中文国际（美） Ⓢ
+https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
+#EXTINF:-1 tvg-name="CCTV-6 电影" tvg-logo="https://i.imgur.com/SsPN5I3.png" tvg-id="CCTV6.cn" tvg-chno="7" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-6 电影
+http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 tvg-name="CCTV-7 国防军事" tvg-logo="https://i.imgur.com/GhXlUpM.png" tvg-id="CCTV7.cn" tvg-chno="8" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-7 国防军事
+http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://i.imgur.com/Qg1opg9.png" tvg-id="CCTV8.cn" tvg-chno="9" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-8 电视剧
+http://74.91.26.218:82/live/cctv8hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://i.imgur.com/Ruyzhu5.png" tvg-id="CCTV9.cn" tvg-chno="10" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-9 纪录
+http://74.91.26.218:82/live/cctv9hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-10 科教" tvg-logo="https://i.imgur.com/W8JNs1s.png" tvg-id="CCTV10.cn" tvg-chno="11" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-10 科教
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-11 戏曲" tvg-logo="https://i.imgur.com/0MeegZK.png" tvg-id="CCTV11.cn" tvg-chno="12" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-11 戏曲
+http://74.91.26.218:82/live/cctv11hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-12 社会与法" tvg-logo="https://i.imgur.com/gZNwF1a.png" tvg-id="CCTV12.cn" tvg-chno="13" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-12 社会与法
+http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/pPO8uJN.png" tvg-id="CCTV13.cn" tvg-chno="14" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-13 新闻
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-14 少儿" tvg-logo="https://i.imgur.com/SORrhtE.png" tvg-id="CCTV14.cn" tvg-chno="15" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-14 少儿
+http://74.91.26.218:82/live/cctv14hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-15 音乐" tvg-logo="https://i.imgur.com/V9I1ZyB.png" tvg-id="CCTV15.cn" tvg-chno="16" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-15 音乐
+http://74.91.26.218:82/live/cctv15hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-17 农业农村" tvg-logo="https://i.imgur.com/XMsoHut.png" tvg-id="CCTV17.cn" tvg-chno="17" tvg-country="CN" group-title="CH | CHINE - چین",CCTV-17 农业农村
+http://74.91.26.218:82/live/cctv17hd.m3u8
+#EXTINF:-1 tvg-name="FZTV-1 News 新闻综合频道" tvg-logo="https://i.imgur.com/QvBxGw3.png" tvg-id="FZTV1.cn" tvg-chno="18" tvg-country="CN" group-title="CH | CHINE - چین",FZTV-1 News 新闻综合频道
+http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+#EXTINF:-1 tvg-name="FZTV-3 Lifestyle Channel 生活频道" tvg-logo="https://i.imgur.com/jt7CWDT.png" tvg-id="FZTV3.cn" tvg-chno="19" tvg-country="CN" group-title="CH | CHINE - چین",FZTV-3 Lifestyle Channel 生活频道
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="FZTV-4 Children 少儿频道" tvg-logo="https://i.imgur.com/J4WtNTX.png" tvg-id="FZTVkids.cn" tvg-chno="20" tvg-country="CN" group-title="CH | CHINE - چین",FZTV-4 Children 少儿频道
+http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+#EXTINF:-1 tvg-name="TV BRICS Chinese" tvg-logo="https://i.imgur.com/896132Z.png" tvg-id="TVBRICSChinese.cn" tvg-chno="1" tvg-country="CN" group-title="CH | CHINE - چین",TV BRICS Chinese
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",مامۆستا نورالدین ١
+https://tinyurl.com/teraman1
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",مامۆستا نورالدین ٢
+https://tinyurl.com/teraman2
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٣" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٣
+https://tinyurl.com/teraman3
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٤" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٤
+https://tinyurl.com/teraman4
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٥" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٥
+https://tinyurl.com/teraman5
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٦" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٦
+https://tinyurl.com/teraman6
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٧" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٧
+https://tinyurl.com/teraman7
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٨" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٨
+https://tinyurl.com/teraman8
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٩" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٩
+https://tinyurl.com/teraman9
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١٠" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١٠
+https://tinyurl.com/teraman10
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١١" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١١
+https://tinyurl.com/teraman11
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١٢" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١٢
+https://tinyurl.com/teraman12
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١٣" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١٣
+https://tinyurl.com/teraman13
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١٤" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١٤
+https://tinyurl.com/teraman14
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١٥" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١٥
+https://tinyurl.com/teraman15
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١٦" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١٦
+https://tinyurl.com/teraman16
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١٧" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١٧
+https://tinyurl.com/teraman17
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١٨" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١٨
+https://tinyurl.com/teraman18
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ١٩" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ١٩
+https://tinyurl.com/teraman19
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٠" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٠
+https://tinyurl.com/teraman20
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢١" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢١
+https://tinyurl.com/teraman21
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٢" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٢
+https://tinyurl.com/teraman22
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٣" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٣
+https://tinyurl.com/teraman23
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٤" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٤
+https://tinyurl.com/teraman24
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٥" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٥
+https://tinyurl.com/teraman25
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٥" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٥
+https://tinyurl.com/teraman26
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٦" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٦
+https://tinyurl.com/teraman26
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٧" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٧
+https://tinyurl.com/teraman27
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٨" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٨
+https://tinyurl.com/teraman28
+#EXTINF:-1  tvg-name="مامۆستا نورالدین ٢٩" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="مامۆستا نورالدین",تێڕامان وەرزىپێنج ٢٩
+https://tinyurl.com/teraman29
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  1" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  1
+http://archive.org/download/omar-mahmud-faqie-2021-kurdish/1.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  2" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  2
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/2.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  3" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  3
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/3.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  4" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  4
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/4.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  5" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  5
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/5.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  6" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  6
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/6.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  7" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  7
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/7.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  8" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  8
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/8.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  9" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  9
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/9.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  10" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  10
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/10.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  11" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  11
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/11.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  12" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  12
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/12.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  13" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  13
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/13.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  14" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  14
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/14.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  15" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  15
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/15.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  16" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  16
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/16.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  17" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  17
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/17.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  18" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  18
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/18.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  19" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  19
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/19.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  20" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  20
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/20.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  21" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  21
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/21.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  22" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  22
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/22.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا 23" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  23
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/23.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا 24" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  24
+https://dn720307.ca.archive.org/0/items/omar-mahmud-faqie-2021-kurdish/24.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا 25" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  25
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/25.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا 26" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  26
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/26.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا 27" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  27
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/27.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا 28" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  28
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/28.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا 29" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  29
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/29.mp4
+#EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا 30" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="مامۆستامحمد",ژیاننامەی پێغەمبەری خودا  30
+https://archive.org/download/omar-mahmud-faqie-2021-kurdish/30.mp4
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 1" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX ACTION 1
+http://8k.lol:80/19765982173986/15908418752697/64295
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 2" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX ACTION 2
+http://8k.lol:80/19765982173986/15908418752697/64296
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 3" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX ACTION 3
+http://8k.lol:80/19765982173986/15908418752697/64297
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 4" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX ACTION 4
+http://8k.lol:80/19765982173986/15908418752697/64298
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 5" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX ACTION 5
+http://8k.lol:80/19765982173986/15908418752697/64299
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX SCi-Fi" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX SCi-Fi
+http://8k.lol:80/19765982173986/15908418752697/64300
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX FAMILY" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX FAMILY
+http://8k.lol:80/19765982173986/15908418752697/64301
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX HORROR 1" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX HORROR 1
+http://8k.lol:80/19765982173986/15908418752697/64302
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX HORROR 2" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX HORROR 2
+http://8k.lol:80/19765982173986/15908418752697/64303
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX HENDY" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX HENDY
+http://8k.lol:80/19765982173986/15908418752697/64304
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX WAR" tvg-logo="https://up6.cc/2025/10/176373445817231.png" group-title="AR | NETFLIX ➤ نـت فلــيكس",NETFLIX WAR
+http://8k.lol:80/19765982173986/15908418752697/64305
