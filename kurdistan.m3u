@@ -661,3 +661,293 @@ http://8k.lol:80/19765982173986/15908418752697/406010
 http://8k.lol:80/19765982173986/15908418752697/406011
 #EXTINF:-1  tvg-name="b-sports xtra" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",b-sports xtra
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1  tvg-name="ALWAN SPORT 1" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 1
+http://8k.lol:80/19765982173986/15908418752697/568778
+#EXTINF:-1  tvg-name="ALWAN SPORT 2" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 2
+http://8k.lol:80/19765982173986/15908418752697/568779
+#EXTINF:-1  tvg-name="ALWAN SPORT 3" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 3
+http://8k.lol:80/19765982173986/15908418752697/568780
+#EXTINF:-1  tvg-name="ALWAN SPORT 4" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 4
+http://8k.lol:80/19765982173986/15908418752697/568781
+#EXTINF:-1  tvg-name="ALWAN SPORT 5" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 5
+http://8k.lol:80/19765982173986/15908418752697/568782
+#EXTINF:-1  tvg-name="ALWAN SPORT 6" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 6
+http://8k.lol:80/19765982173986/15908418752697/568783
+#EXTINF:-1  tvg-name="ALWAN SPORT 7" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 7
+http://8k.lol:80/19765982173986/15908418752697/568784
+#EXTINF:-1  tvg-name="ALWAN SPORT 8" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 8
+http://8k.lol:80/19765982173986/15908418752697/568785
+#EXTINF:-1  tvg-name="ALWAN SPORT 9" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 9
+http://8k.lol:80/19765982173986/15908418752697/568786
+#EXTINF:-1  tvg-name="ALWAN SPORT 10" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 10
+http://8k.lol:80/19765982173986/15908418752697/568787
+#EXTINF:-1  tvg-name="ALWAN SPORT F1" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT F1
+https://tinyurl.com/onesmarttv647q3463
+#EXTINF:-1  tvg-name="ALWAN SPORT UFC" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT UFC
+https://tinyurl.com/onesmarttv87654
+#EXTINF:-1  tvg-name="ALWAN SPORT WWE" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT WWE
+https://tinyurl.com/onesmarttv74652
+#EXTINF:-1  tvg-name="National Geographic ABU DHABI" tvg-logo="https://i.postimg.cc/T2F56N5L/National-geographic-200.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",National Geographic ABU DHABI
+http://tvtop4k.pro:80/7561512170/5952254616/595709
+#EXTINF:-1  tvg-name="National Geographic" tvg-logo="https://i.postimg.cc/T2F56N5L/National-geographic-200.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",National Geographic
+http://8k.lol:80/19765982173986/15908418752697/279442
+#EXTINF:-1  tvg-name="National Geographic Wild" tvg-logo="https://i.postimg.cc/xTD4wccH/Natinal-wild-200.jpg" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",National Geographic Wild
+http://8k.lol:80/19765982173986/15908418752697/279441
+#EXTINF:-1  tvg-name="BBC EARTH" tvg-logo="" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",BBC EARTH
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/480p-en-cc/index.m3u8
+#EXTINF:-1  tvg-name="One World" tvg-logo="" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",One World
+http://familyplus.me:8080/live/32741457279124/72527616189843/329626.ts
+#EXTINF:-1  tvg-name="K24 Docu" tvg-logo="" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",K24 Docu
+http://max4kcdn.com:8080/live/5161699711/3840575058/141597.m3u8
+#EXTINF:-1 tvg-name="RENG Docu" tvg-logo="https://i.postimg.cc/RVpDb3WG/reng-documentary-1.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",RENG Docu
+http://iptvtree.net:8080/Javamicro/0481fbb702/193390
+#EXTINF:-1 tvg-name="IRIB Mostanad" tvg-logo="https://i.imgur.com/lRDgugZ.png" tvg-id="IRIBMostanad.ir" tvg-chno="9" tvg-country="IR" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",IRIB Mostanad
+https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8
+#EXTINF:-1 tvg-name="WILD EARTH" tvg-logo="" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",WILD EARTH
+https://dqga3jatxofgx.cloudfront.net/WildEarth480.m3u8
+#EXTINF:-1 tvg-name="ASTERA Docu" tvg-logo="" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",ASTERA Docu
+http://familyplus.me:8080/live/32741457279124/72527616189843/74755.ts
+#EXTINF:-1  tvg-name="Oman Dokumentary" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/60b5da80cd.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",Oman Documentary
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist_b900000_t64NDgwcA==.m3u8
+#EXTINF:-1 tvg-name="TRT Belgesel" tvg-logo="https://i.imgur.com/MGO87pe.png" tvg-id="TRTBelgesel.tr" tvg-chno="8" tvg-country="TR" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",TRT Belgesel
+https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="Animalbox" tvg-logo="https://i.postimg.cc/3J4YLjyn/Animal-Box-200.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",Animal Box
+https://live20.bozztv.com/giatv/giatv-animalbox/animalbox/chunks.m3u8
+#EXTINF:-1  tvg-name="MMN Ducumetary" tvg-logo="https://i.postimg.cc/SNdB0bbj/MMN-Documentary.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",MMN Documentary
+http://mmn.mypsx.net:1935/live/mmnhddocumentary/playlist.m3u8
+ajazira-wathaiqya-200.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",Al Jazeera Documentary
+https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+#EXTINF:-1  tvg-name="Amazing Discoveries" tvg-logo="https://i.postimg.cc/v84wJbny/Ad-tv-200.jpg" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",Amazing Discoveries
+https://rpn.bozztv.com/gfaith/gfaith-amazing/tracks-v1a1/mono.m3u8
+#EXTINF:-1  tvg-name="DocuBOX" tvg-logo="https://i.postimg.cc/Jzpgm6wk/Docu-Box-200.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",DocuBOX
+http://iptv.prosto.tv:7000/ch93/video.m3u8
+#EXTINF:-1  tvg-name="WildEarth" tvg-logo="https://i.postimg.cc/XY9JzCtm/Wild-earth-hd-200.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",WildEarth
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1 tvg-id="MBC1.ae" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+#EXTINF:-1 tvg-id="MBC1Egypt.eg" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 1 Egypt
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+#EXTINF:-1 tvg-id="MBC1USA.us" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 1 USA [Geo-USA]
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
+#EXTINF:-1 tvg-id="MBC3USA.us" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="MBC",MBC 3 USA [Geo-USA]
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 tvg-id="MBC4.ae" tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="MBC",MBC 4
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 tvg-id="MBC5.ae" tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="MBC",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="MBC",MBC Bollywood [Geo-USA]
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-id="MBCDrama.ae" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="MBC",MBC Drama
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+#EXTINF:-1 tvg-id="MBCDramaUSA.us" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="MBC",MBC Drama USA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+#EXTINF:-1 tvg-id="MBCIraq.iq" tvg-logo="https://i.imgur.com/D0LxiPE.png" group-title="MBC",MBC Iraq
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+#EXTINF:-1 tvg-id="MBCMasr.eg" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="MBC",MBC Masr
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 tvg-id="MBCMasr2.eg" tvg-logo="https://i.imgur.com/KHo7Gtn.png" group-title="MBC",MBC Masr 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-id="MBCMasrDrama.sa" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="MBC",MBC Masr Drama
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-id="MBCMasrUSA.us" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="MBC",MBC Masr USA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8
+#EXTINF:-1 tvg-id="MBCMood.sa" tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?type=png" group-title="MBC",MBC Mood
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusDrama.sa" tvg-logo="https://i.imgur.com/lxWdjXG.png" group-title="MBC",MBC+ Drama
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+#EXTINF:-1  tvg-name="QATAR TV 1" tvg-logo="https://i.postimg.cc/jjyvKcXS/QATAR-TV-1.jpg" group-title="AR | ARABIC - عەرەبی",QATAR TV 1
+https://qatartv.akamaized.net/hls/live/20000609/qtv1/stream_02/index.m3u8
+#EXTINF:-1  tvg-name="QATAR TV 2" tvg-logo="https://i.postimg.cc/jjyvKcXS/QATAR-TV-1.jpg" group-title="AR | ARABIC - عەرەبی",QATAR TV 2
+https://qatartv.akamaized.net/hls/live/20000611/qtv2/stream_04/index.m3u8
+#EXTINF:-1  tvg-name="QATAR Quran Kareem" tvg-logo="https://i.postimg.cc/jjyvKcXS/QATAR-TV-1.jpg" group-title="AR | ARABIC - عەرەبی",QATAR Quran Kareem
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
+#EXTINF:-1  tvg-name="AL Wousta" tvg-logo="https://i.postimg.cc/J4GdBbxL/alwousta.jpg" group-title="AR | ARABIC - عەرەبی",AL Wousta
+https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/alwoustapublish/alwoustatv_source/chunks.m3u8
+#EXTINF:-1 tvg-name="Al Saudiya Alaan" tvg-logo="https://i.imgur.com/sEOjApe.png" tvg-id="AlSaudiyaAlaan.sa" tvg-chno="5" tvg-country="SA" group-title="AR | ARABIC - عەرەبی",Al Saudiya Alaan
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
+#EXTINF:-1  tvg-name="AL RASHEED TV" tvg-logo="https://i.postimg.cc/J4GdBbxL/alwousta.jpg" group-title="AR | ARABIC - عەرەبی",AL RASHEED TV
+https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
+#EXTINF:-1  tvg-name="Oman TV" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/61dd71a00e.png" group-title="AR | ARABIC - عەرەبی",Oman TV
+https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist_b900000.m3u8
+#EXTINF:-1  tvg-name="Oman Sport" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/612f7162ee.png" group-title="AR | ARABIC - عەرەبی",Oman Sport
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist_b2000000.m3u8
+#EXTINF:-1  tvg-name="Oman Dokumentary" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/60b5da80cd.png" group-title="AR | ARABIC - عەرەبی",Oman Documentary
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist_b900000_t64NDgwcA==.m3u8
+#EXTINF:-1  tvg-name="Oman Mubasher" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/168/60b5dac845.png" group-title="AR | ARABIC - عەرەبی",Oman Mubasher
+https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist_b900000_t64NDgwcA==.m3u8
+#EXTINF:-1  tvg-name="Ajman TV" tvg-logo="https://i.postimg.cc/wBSvMDpD/ajman.jpg" group-title="AR | ARABIC - عەرەبی",Ajman TV
+https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+#EXTINF:-1  tvg-name="Sharjah TV 1" tvg-logo="https://i.postimg.cc/L4r8rVnj/Sharjah-TV.jpg" group-title="AR | ARABIC - عەرەبی",Sharjah TV 1
+https://live.kwikmotion.com/smc1live/smc1tv.smil/smc1publish/smc1tvhd_source/chunks.m3u8
+#EXTINF:-1  tvg-name="Sharjah TV 2" tvg-logo="https://i.postimg.cc/L4r8rVnj/Sharjah-TV.jpg" group-title="AR | ARABIC - عەرەبی",Sharjah TV 2
+https://svs.itworkscdn.net/smc2live/smc2tv.smil/smc2publish/smc2tv_source/chunks.m3u8
+#EXTINF:-1  tvg-name="Sharjah Quran Kareem" tvg-logo="https://i.postimg.cc/L4r8rVnj/Sharjah-TV.jpg" group-title="AR | ARABIC - عەرەبی",Sharjah Quran Kareem
+https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
+#EXTINF:-1  tvg-name="Sharjah Karbae" tvg-logo="https://i.postimg.cc/L4r8rVnj/Sharjah-TV.jpg" group-title="AR | ARABIC - عەرەبی",Sharjah Karbae
+https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/kablatvpublish/kabtv_source/chunks.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="OSN YAHALA HD" tvg-logo="https://content.osn.com/logo/channel/cropped/OYH.png" group-title="AR | OSN ➢ او اس ان",OSN YAHALA HD
+http://8k.lol:80/19765982173986/15908418752697/405806
+#EXTINF:-1 tvg-id="" tvg-name="OSN YAHALA BIL ARABI HD" tvg-logo="https://content.osn.com/logo/channel/cropped/OYA.png" group-title="AR | OSN ➢ او اس ان",OSN YAHALA BIL ARABI HD
+http://8k.lol:80/19765982173986/15908418752697/405807
+#EXTINF:-1 tvg-id="" tvg-name="OSN TURCODRAMA" tvg-logo="https://content.osn.com/logo/channel/cropped/OYC.png" group-title="AR | OSN ➢ او اس ان",OSN TURCODRAMA
+http://8k.lol:80/19765982173986/15908418752697/405808
+#EXTINF:-1 tvg-id="" tvg-name="OSN CINEMA 1" tvg-logo="https://content.osn.com/logo/channel/cropped/CM1.png" group-title="AR | OSN ➢ او اس ان",OSN CINEMA 1
+http://8k.lol:80/19765982173986/15908418752697/405840
+#EXTINF:-1 tvg-id="" tvg-name="OSN CINEMA 2" tvg-logo="https://content.osn.com/logo/channel/cropped/CM2.png" group-title="AR | OSN ➢ او اس ان",OSN CINEMA 2
+http://8k.lol:80/19765982173986/15908418752697/405841
+#EXTINF:-1 tvg-id="" tvg-name="OSN MUSALSALAT 1" tvg-logo="https://content.osn.com/logo/channel/cropped/SER.png" group-title="AR | OSN ➢ او اس ان",OSN MUSALSALAT 1
+http://8k.lol:80/19765982173986/15908418752697/405837
+#EXTINF:-1 tvg-id="" tvg-name="OSN MUSALSALAT 2" tvg-logo="https://content.osn.com/logo/channel/cropped/SE2.png" group-title="AR | OSN ➢ او اس ان",OSN MUSALSALAT 2
+http://8k.lol:80/19765982173986/15908418752697/405838
+#EXTINF:-1 tvg-id="" tvg-name="OSN AL YOUM HD" tvg-logo="https://content.osn.com/logo/channel/cropped/YAW.png" group-title="AR | OSN ➢ او اس ان",OSN AL YOUM HD
+http://8k.lol:80/19765982173986/15908418752697/405839
+#EXTINF:-1 tvg-id="" tvg-name="OSN SAFWAH" tvg-logo="https://content.osn.com/logo/channel/cropped/SAF.png" group-title="AR | OSN ➢ او اس ان",OSN SAFWAH
+http://8k.lol:80/19765982173986/15908418752697/405843
+#EXTINF:-1 tvg-id="" tvg-name="OSN FAN" tvg-logo="https://content.osn.com/logo/channel/cropped/FAN.png" group-title="AR | OSN ➢ او اس ان",OSN FAN
+http://8k.lol:80/19765982173986/15908418752697/405842
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART AFLAM1" tvg-logo="https://image.mysatgo.com/resize-width/400//content/1/n2/39/Thumbnail.png?v=637265452110957181" group-title="AR | OSN ➢ او اس ان",OSN ART AFLAM1
+http://8k.lol:80/19765982173986/15908418752697/405798
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART AFLAM2" tvg-logo="https://image.mysatgo.com/resize-width/400//content/1/kW/40/Thumbnail.png?v=637196184316946265" group-title="AR | OSN ➢ او اس ان",OSN ART AFLAM2
+http://8k.lol:80/19765982173986/15908418752697/405799
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART CINEMA" tvg-logo="https://image.mysatgo.com/resize-width/400//content/9/xd/44/Thumbnail.png?v=637196186049606132" group-title="AR | OSN ➢ او اس ان",OSN ART CINEMA
+http://8k.lol:80/19765982173986/15908418752697/405800
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART Hekayat1" tvg-logo="https://image.mysatgo.com/resize-width/400//content/o/dD/42/Thumbnail.png?v=637196186367575383" group-title="AR | OSN ➢ او اس ان",OSN ART Hekayat1
+http://8k.lol:80/19765982173986/15908418752697/405801
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART Hekayat2" tvg-logo="https://image.mysatgo.com/resize-width/400//content/F/_Y/43/Thumbnail.png?v=637196187199139556" group-title="AR | OSN ➢ او اس ان",OSN ART Hekayat2
+http://8k.lol:80/19765982173986/15908418752697/405802
+#EXTINF:-1 tvg-id="" tvg-name="Art" tvg-logo="https://up6.cc/2025/03/174226770599511.png" group-title="AR | OSN ➢ او اس ان",Art
+http://8k.lol:80/19765982173986/15908418752697/405803
+#EXTINF:-1 tvg-id="" tvg-name="Art Moives" tvg-logo="https://image.mysatgo.com/resize-width/400//content/N/Ct/10015/Thumbnail.png?v=637218773241590457" group-title="AR | OSN ➢ او اس ان",Art Moives
+http://8k.lol:80/19765982173986/15908418752697/405804
+#EXTINF:-1 tvg-id="" tvg-name="OSN Documentary" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN Documentary
+http://8k.lol:80/19765982173986/15908418752697/465723
+#EXTINF:-1 tvg-id="" tvg-name="OSN MOVIES ACTION" tvg-logo="https://content.osn.com/logo/channel/cropped/AHD.png" group-title="AR | OSN ➢ او اس ان",OSN MOVIES ACTION
+http://8k.lol:80/19765982173986/15908418752697/405809
+#EXTINF:-1 tvg-id="" tvg-name="OSN MOVIES Premiere" tvg-logo="https://content.osn.com/logo/channel/cropped/OM1.png" group-title="AR | OSN ➢ او اس ان",OSN MOVIES Premiere
+http://8k.lol:80/19765982173986/15908418752697/405810
+#EXTINF:-1 tvg-id="" tvg-name="OSN MOVIES Holloway" tvg-logo="https://content.osn.com/logo/channel/cropped/OPR.png" group-title="AR | OSN ➢ او اس ان",OSN MOVIES Holloway
+http://8k.lol:80/19765982173986/15908418752697/405811
+#EXTINF:-1 tvg-id="" tvg-name="OSN COMDEY" tvg-logo="https://content.osn.com/logo/channel/cropped/OMC.png" group-title="AR | OSN ➢ او اس ان",OSN COMDEY
+http://8k.lol:80/19765982173986/15908418752697/405812
+#EXTINF:-1 tvg-id="" tvg-name="OSN Movies  FAMILY" tvg-logo="https://content.osn.com/logo/channel/cropped/OFM.png" group-title="AR | OSN ➢ او اس ان",OSN Movies  FAMILY
+http://8k.lol:80/19765982173986/15908418752697/405813
+#EXTINF:-1 tvg-id="" tvg-name="OSN Crime" tvg-logo="https://content.osn.com/logo/channel/cropped/OBG.png" group-title="AR | OSN ➢ او اس ان",OSN Crime
+http://8k.lol:80/19765982173986/15908418752697/405815
+#EXTINF:-1 tvg-id="" tvg-name="OSN Showcase" tvg-logo="https://content.osn.com/logo/channel/cropped/OFH.png" group-title="AR | OSN ➢ او اس ان",OSN Showcase
+http://8k.lol:80/19765982173986/15908418752697/405816
+#EXTINF:-1 tvg-id="" tvg-name="OSN  Showcase Classics" tvg-logo="https://content.osn.com/logo/channel/cropped/OST.png" group-title="AR | OSN ➢ او اس ان",OSN  Showcase Classics
+http://8k.lol:80/19765982173986/15908418752697/405817
+#EXTINF:-1 tvg-id="" tvg-name="OSN TCM" tvg-logo="https://content.osn.com/logo/channel/cropped/OCM.png" group-title="AR | OSN ➢ او اس ان",OSN TCM
+http://8k.lol:80/19765982173986/15908418752697/405818
+#EXTINF:-1 tvg-id="" tvg-name="OSN One" tvg-logo="https://content.osn.com/logo/channel/cropped/OTO.png" group-title="AR | OSN ➢ او اس ان",OSN One
+http://8k.lol:80/19765982173986/15908418752697/405819
+#EXTINF:-1 tvg-id="" tvg-name="OSN TLC" tvg-logo="https://content.osn.com/logo/channel/cropped/OLH.png" group-title="AR | OSN ➢ او اس ان",OSN TLC
+http://8k.lol:80/19765982173986/15908418752697/405820
+#EXTINF:-1 tvg-id="" tvg-name="OSN Discovery Family HD" tvg-logo="https://content.osn.com/logo/channel/cropped/OLH.png" group-title="AR | OSN ➢ او اس ان",OSN Discovery Family HD
+http://8k.lol:80/19765982173986/15908418752697/405821
+#EXTINF:-1 tvg-id="" tvg-name="OSN Nick Jr." tvg-logo="https://content.osn.com/logo/channel/cropped/NJR.png" group-title="AR | OSN ➢ او اس ان",OSN Nick Jr.
+http://8k.lol:80/19765982173986/15908418752697/405822
+#EXTINF:-1 tvg-id="" tvg-name="OSN Nicktoons" tvg-logo="https://content.osn.com/logo/channel/cropped/NKT.png" group-title="AR | OSN ➢ او اس ان",OSN Nicktoons
+http://8k.lol:80/19765982173986/15908418752697/405823
+#EXTINF:-1 tvg-id="" tvg-name="OSN Motorvision+" tvg-logo="https://content.osn.com/logo/channel/cropped/KDZ.png" group-title="AR | OSN ➢ او اس ان",OSN Motorvision+
+http://8k.lol:80/19765982173986/15908418752697/405824
+#EXTINF:-1 tvg-id="" tvg-name="OSN Nickelodeon" tvg-logo="https://content.osn.com/logo/channel/cropped/NIC.png" group-title="AR | OSN ➢ او اس ان",OSN Nickelodeon
+http://8k.lol:80/19765982173986/15908418752697/405825
+#EXTINF:-1 tvg-id="" tvg-name="OSN Moonbug Kids" tvg-logo="https://content.osn.com/logo/channel/cropped/MBU.png" group-title="AR | OSN ➢ او اس ان",OSN Moonbug Kids
+http://8k.lol:80/19765982173986/15908418752697/405826
+#EXTINF:-1 tvg-id="" tvg-name="OSN FATAFEAT" tvg-logo="https://content.osn.com/logo/channel/cropped/FTF.png" group-title="AR | OSN ➢ او اس ان",OSN FATAFEAT
+http://8k.lol:80/19765982173986/15908418752697/405827
+#EXTINF:-1 tvg-id="" tvg-name="OSN Animal Planet HD" tvg-logo="https://content.osn.com/logo/channel/cropped/APL.png" group-title="AR | OSN ➢ او اس ان",OSN Animal Planet HD
+http://8k.lol:80/19765982173986/15908418752697/405828
+#EXTINF:-1 tvg-id="" tvg-name="OSN Cartoon Network" tvg-logo="https://content.osn.com/logo/channel/cropped/TCN.png" group-title="AR | OSN ➢ او اس ان",OSN Cartoon Network
+http://8k.lol:80/19765982173986/15908418752697/405829
+#EXTINF:-1 tvg-id="" tvg-name="OSN Discovery HD" tvg-logo="https://content.osn.com/logo/channel/cropped/DSC.png" group-title="AR | OSN ➢ او اس ان",OSN Discovery HD
+http://8k.lol:80/19765982173986/15908418752697/405830
+#EXTINF:-1 tvg-id="" tvg-name="OSN Discovery IDX" tvg-logo="https://content.osn.com/logo/channel/cropped/DCX.png" group-title="AR | OSN ➢ او اس ان",OSN Discovery IDX
+http://8k.lol:80/19765982173986/15908418752697/405831
+#EXTINF:-1 tvg-id="" tvg-name="OSN Mezze" tvg-logo="https://content.osn.com/logo/channel/cropped/OMZ.png" group-title="AR | OSN ➢ او اس ان",OSN Mezze
+http://8k.lol:80/19765982173986/15908418752697/405834
+#EXTINF:-1 tvg-id="" tvg-name="OSN TLC" tvg-logo="https://content.osn.com/logo/channel/cropped/TLC.png" group-title="AR | OSN ➢ او اس ان",OSN TLC
+http://8k.lol:80/19765982173986/15908418752697/405835
+#EXTINF:-1 tvg-id="" tvg-name="OSN BLIPPI AND FRIENDS" tvg-logo="https://content.osn.com/logo/channel/cropped/ETV.png" group-title="AR | OSN ➢ او اس ان",OSN BLIPPI AND FRIENDS
+http://8k.lol:80/19765982173986/15908418752697/405836
+#EXTINF:-1 tvg-id="" tvg-name="OSN Ginx eSports" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN Ginx eSports
+http://8k.lol:80/19765982173986/15908418752697/405845
+#EXTINF:-1 tvg-id="" tvg-name="OSN Bloomberg" tvg-logo="https://content.osn.com/logo/channel/cropped/BTV.png" group-title="AR | OSN ➢ او اس ان",OSN Bloomberg
+http://8k.lol:80/19765982173986/15908418752697/405846
+#EXTINF:-1 tvg-id="" tvg-name="OSN C1" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN C1
+http://8k.lol:80/19765982173986/15908418752697/405847
+#EXTINF:-1 tvg-id="" tvg-name="OSN MTV 00S" tvg-logo="https://content.osn.com/logo/channel/cropped/VH1.png" group-title="AR | OSN ➢ او اس ان",OSN MTV 00S
+http://8k.lol:80/19765982173986/15908418752697/405848
+#EXTINF:-1 tvg-id="" tvg-name="OSN GAME TOON" tvg-logo="https://content.osn.com/logo/channel/cropped/MTL.png" group-title="AR | OSN ➢ او اس ان",OSN GAME TOON
+http://8k.lol:80/19765982173986/15908418752697/405849
+#EXTINF:-1 tvg-id="" tvg-name="OSN FashionTV" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN FashionTV
+http://8k.lol:80/19765982173986/15908418752697/405850
+#EXTINF:-1 tvg-id="" tvg-name="OSN TFC" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN TFC
+http://8k.lol:80/19765982173986/15908418752697/405851
+#EXTINF:-1 tvg-id="" tvg-name="OSN eCLUTCH Arabic" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN eCLUTCH Arabic
+http://8k.lol:80/19765982173986/15908418752697/647119
+#EXTINF:-1 tvg-id="" tvg-name="OSN MCM TOP" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN MCM TOP
+http://8k.lol:80/19765982173986/15908418752697/647120
+#EXTINF:-1 tvg-id="" tvg-name="OSN Eclutch live 1" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN Eclutch live 1
+http://8k.lol:80/19765982173986/15908418752697/647121
+#EXTINF:-1 tvg-id="" tvg-name="OSN Eclutch live 2" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN Eclutch live 2
+http://8k.lol:80/19765982173986/15908418752697/647122
+#EXTINF:-1 tvg-id="" tvg-name="OSN Eclutch live acc" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN Eclutch live acc
+http://8k.lol:80/19765982173986/15908418752697/647123
+#EXTINF:-1 tvg-id="" tvg-name="OSN Esport24" tvg-logo="" group-title="AR | OSN ➢ او اس ان",OSN Esport24
+http://8k.lol:80/19765982173986/15908418752697/647124
+#EXTINF:-1 tvg-name="IRIB TV1" tvg-logo="https://i.imgur.com/rad9Guw.png" tvg-id="IRIB1.ir" tvg-chno="1" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB TV1
+https://ncdn.telewebion.ir/tv1/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB TV2" tvg-logo="https://i.imgur.com/FKiTd3O.png" tvg-id="IRIB2.ir" tvg-chno="2" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB TV2
+https://ncdn.telewebion.ir/tv2/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB TV3" tvg-logo="https://i.imgur.com/6cIaH0c.png" tvg-id="IRIB3.ir" tvg-chno="3" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB TV3
+https://ncdn.telewebion.ir/tv3/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB TV4" tvg-logo="https://i.imgur.com/fsdz81l.png" tvg-id="IRIB4.ir" tvg-chno="4" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB TV4 Ⓢ
+https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB TV5/Tehran TV" tvg-logo="https://i.imgur.com/VdOFcN4.png" tvg-id="IRIB5.ir" tvg-chno="5" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB TV5/Tehran TV Ⓢ
+https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
+#EXTINF:-1  tvg-name="IRIB Kordestan" tvg-logo="" group-title="IR | IRAN - ئێران",IRIB Kordestan
+https://live-aburayhan1103.telewebion.net/ek/kordestan/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRINN" tvg-logo="https://i.imgur.com/7HL4joq.png" tvg-id="IRINN.ir" tvg-chno="6" tvg-country="IR" group-title="IR | IRAN - ئێران",IRINN
+http://185.9.2.18/chid_926/index.m3u8
+#EXTINF:-1 tvg-name="IRIB Amoozesh" tvg-logo="https://i.imgur.com/qox2azH.png" tvg-id="AmouzeshTV.ir" tvg-chno="7" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Amoozesh Ⓢ
+https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Quran" tvg-logo="https://i.imgur.com/nmOKBaK.png" tvg-id="QuranTV.ir" tvg-chno="8" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Quran
+https://ncdn.telewebion.ir/quran/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Mostanad" tvg-logo="https://i.imgur.com/lRDgugZ.png" tvg-id="IRIBMostanad.ir" tvg-chno="9" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Mostanad
+https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Namayesh" tvg-logo="https://i.imgur.com/Nq0pCGr.png" tvg-id="NamayeshTV.ir" tvg-chno="10" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Namayesh
+https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Ofogh" tvg-logo="https://i.imgur.com/fhqeYGb.png" tvg-id="OfoghTV.ir" tvg-chno="11" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Ofogh
+https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Varzesh" tvg-logo="https://i.imgur.com/tRLSrxa.png" tvg-id="VarzeshTV.ir" tvg-chno="12" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Varzesh
+https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Pooya & Nahal" tvg-logo="https://i.imgur.com/hjeQUtg.png" tvg-id="PooyaTV.ir" tvg-chno="13" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Pooya & Nahal
+https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Salamat" tvg-logo="https://i.imgur.com/K0YUhne.png" tvg-id="SalamatTV.ir" tvg-chno="14" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Salamat Ⓢ
+https://ncdn.telewebion.ir/salamat/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Nasim" tvg-logo="https://i.imgur.com/EqjQN83.png" tvg-id="Nasim.ir" tvg-chno="15" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Nasim
+https://ncdn.telewebion.ir/nasim/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Omid" tvg-logo="https://i.imgur.com/s9iUe1l.png" tvg-id="IRIBOmid.ir" tvg-chno="16" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Omid Ⓢ
+https://ncdn.telewebion.ir/omid/live/playlist.m3u8
+#EXTINF:-1 tvg-name="IRIB Tamasha" tvg-logo="https://i.imgur.com/YffSCWH.png" tvg-id="Tamasha.ir" tvg-chno="17" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB Tamasha
+https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
+#EXTINF:-1 tvg-name="iFilm" tvg-logo="https://i.imgur.com/4Z9L1AW.png" tvg-id="iFilmPersian.ir" tvg-chno="18" tvg-country="IR" group-title="IR | IRAN - ئێران",iFilm
+https://live.presstv.co.uk/hls/ifilmfa.m3u8
+#EXTINF:-1 tvg-name="IRIB UHD-HDR" tvg-logo="https://i.imgur.com/qZ98jaa.png" tvg-id="IRIBUHD.ir" tvg-chno="19" tvg-country="IR" group-title="IR | IRAN - ئێران",IRIB UHD-HDR
+https://ncdn.telewebion.ir/faratar/live/playlist.m3u8
+#EXTINF:-1 tvg-name="iFilm 2" tvg-logo="https://i.imgur.com/WZrGsFb.png" tvg-id="iFilm2.ir" tvg-chno="4" tvg-country="IR" group-title="IR | IRAN - ئێران",iFilm 2 Ⓢ
+https://live.presstv.co.uk/hls/ifilm2.m3u8
+#EXTINF:-1 tvg-name="iFilm Arabic" tvg-logo="https://i.imgur.com/D3cXTpJ.png" tvg-id="iFilmArabic.ir" tvg-chno="5" tvg-country="IR" group-title="IR | IRAN - ئێران",iFilm Arabic Ⓢ
+https://live.presstv.co.uk/hls/ifilmar.m3u8
+#EXTINF:-1 tvg-name="iFilm English" tvg-logo="https://i.imgur.com/RdC0DQk.png" tvg-id="iFilmEnglish.ir" tvg-chno="6" tvg-country="IR" group-title="IR | IRAN - ئێران",iFilm English Ⓢ
+https://live.presstv.co.uk/hls/ifilmen.m3u8
+#EXTINF:-1 tvg-name="Al-Alam News Network" tvg-logo="https://i.imgur.com/UbD0Ndr.png" tvg-id="AlalamNewsChannel.ir" tvg-chno="12" tvg-country="IR" group-title="IR | IRAN - ئێران",Al-Alam News Network Ⓢ
+https://live2.alalam.ir/alalam.m3u8
+#EXTINF:-1 tvg-name="Press TV" tvg-logo="https://i.imgur.com/X3YP2Gg.png" tvg-id="PressTV.ir" tvg-chno="13" tvg-country="IR" group-title="IR | IRAN - ئێران",Press TV
+https://cdnlive.presstv.ir/cdnlive/smil:cdnlive.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Press TV French" tvg-logo="https://i.imgur.com/X3YP2Gg.png" tvg-id="PressTVFrench.ir" tvg-chno="14" tvg-country="IR" group-title="IR | IRAN - ئێران",Press TV French
+https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="IranPress" tvg-logo="https://i.imgur.com/Qrubr3v.png" tvg-id="IranPress.ir" tvg-chno="16" tvg-country="IR" group-title="IR | IRAN - ئێران",IranPress Ⓢ
+https://live1.presstv.ir/live/iranpress/index.m3u8
