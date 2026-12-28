@@ -30,11 +30,13 @@ http://8k.lol:80/19765982173986/15908418752697/898237
 #EXTINF:-1  tvg-name="Komall TV" tvg-logo="https://i.postimg.cc/FH9bFDWZ/komal.png" group-title="KU | KURDISTAN - کوردستان",Komall TV
 https://183.giatvcdn.com/ssh101/ssh101/onetvkomall/chunks.m3u8
 #EXTINF:-1  tvg-name="Komall Raparin" tvg-logo="https://i.postimg.cc/FH9bFDWZ/komal.png" group-title="KU | KURDISTAN - کوردستان",Komall Raparin
-http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/36726
+http://myserveriptv.com:2082/live/tarekm47/sd654/325932.ts
 #EXTINF:-1  tvg-name="Payam" tvg-logo="https://i.postimg.cc/MpBZG0qv/Payam_tv_200.jpg" group-title="KU | KURDISTAN - کوردستان",Payam
 https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
 #EXTINF:-1  tvg-name="KHAK TV" tvg-logo="https://i.postimg.cc/3Jd6JrTN/xak-tv_200.png" group-title="KU | KURDISTAN - کوردستان",KHAK TV
 http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8
+#EXTINF:-1  tvg-name="Kalapur" tvg-logo="https://i.postimg.cc/nLt2GVGN/496255446-1144041494402484-8735964097426727098-n-jpg-stp-dst-jpg-tt6-cstp-mx2000x2000-ctp-s2000x2000.jpg" group-title="KU | KURDISTAN - کوردستان",Kalapur
+http://myserveriptv.com:2082/live/tarekm47/sd654/300379.ts
 #EXTINF:-1  tvg-name="Kurdistan tv" tvg-logo="https://i.postimg.cc/7YMmrdT6/Kurdistan-tv-200.png" group-title="KU | KURDISTAN - کوردستان",Kurdistan tv
 https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/chunklist_w390183847.m3u8
 #EXTINF:-1  tvg-name="TV Sunnat" tvg-logo="https://i.postimg.cc/tJ86GYsr/tvsunnat.jpg" group-title="KU | KURDISTAN - کوردستان",TV Sunnat
@@ -87,12 +89,12 @@ http://iptvtree.net:8080/Javamicro/0481fbb702/300700
 http://myserveriptv.com:2082/live/tarekm47/sd654/325963.ts
 #EXTINF:-1  tvg-name="Raman HD" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",Raman HD
 http://iboli.2223435.xyz:8080/971502555417/362969097728/504324
-#EXTINF:-1  tvg-name="Nishtimani MN" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",Nishtmani MN
-http://familyplus.me:8080/live/32741457279124/72527616189843/987508.ts
+#EXTINF:-1  tvg-name="Nishtimani MN" tvg-logo="https://i.postimg.cc/d3VzMbWv/339674224-167491782874437-9039141460220352430-n-png-stp-dst-png-cstp-mx1920x1080-ctp-s960x960-nc-ca.png" group-title="KU | KURDISTAN - کوردستان",Nishtmani MN
+http://myserveriptv.com:2082/live/tarekm47/sd654/300434.ts
 #EXTINF:-1  tvg-name="Kurdana" tvg-logo="https://i.postimg.cc/SNGyXftC/kurdana.jpg" group-title="KU | KURDISTAN - کوردستان",Kurdana
 http://185.95.184.33:25461/11787/2486/131
 #EXTINF:-1  tvg-name="Znar" tvg-logo="https://i.postimg.cc/9XZJkz9V/znar.jpg" group-title="KU | KURDISTAN - کوردستان",Znar
-http://dana8kone.com:8080/ioharxxc/ha731597/392689
+http://myserveriptv.com:2082/live/tarekm47/sd654/300483.ts
 #EXTINF:-1  tvg-name="ZED" tvg-logo="https://i.postimg.cc/SNGVy5D4/zed.png" group-title="KU | KURDISTAN - کوردستان",ZED
 http://myserveriptv.com:2082/live/tarekm47/sd654/300290.ts
 #EXTINF:-1  tvg-name="ZED +" tvg-logo="https://i.postimg.cc/JnJcSdGS/zed.png" group-title="KU | KURDISTAN - کوردستان",ZED +
@@ -133,18 +135,16 @@ http://iptvtree.net:8080/Javamicro/0481fbb702/300724
 https://live-aburayhan1103.telewebion.net/ek/kordestan/live/playlist.m3u8
 #EXTINF:-1  tvg-name="TRT Kurdi" tvg-logo="https://i.postimg.cc/SKy2w03W/TRT-Kurdi-200.png" group-title="KU | KURDISTAN - کوردستان",TRT Kurdi
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1  tvg-name="Kalapur" tvg-logo="https://i.postimg.cc/nLt2GVGN/496255446-1144041494402484-8735964097426727098-n-jpg-stp-dst-jpg-tt6-cstp-mx2000x2000-ctp-s2000x2000.jpg" group-title="KU | KURDISTAN - کوردستان",Kalapur
-http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/243475
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="KU | KURDISTAN - کوردستان",NRT SPORT
 http://myserveriptv.com:2082/live/tarekm47/sd654/300289.ts
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="KU | KURDISTAN - کوردستان",AVA SPORT
 http://rahmmax.org:2052/live/22400103024712/84529037687385/601394.ts
 #EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="KU | KURDISTAN - کوردستان",AVA SPORT 2
-http://185.95.184.33:25461/11787/2486/4690
+http://myserveriptv.com:2082/live/tarekm47/sd654/325908.ts
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="KU | KURDISTAN - کوردستان",ASTERA SPORT
 http://lol.bz/bK2yybqf/hQSD4UY/931992
 #EXTINF:-1  tvg-name="LD SPORT" tvg-logo="https://i.postimg.cc/dV5htRzX/images-(2).jpg" group-title="KU | KURDISTAN - کوردستان",LD SPORT
-http://dana8kone.com:8080/ioharxxc/ha731597/392638
+http://myserveriptv.com:2082/live/tarekm47/sd654/300396.ts
 #EXTINF:-1  tvg-name="LD SPORT Cheak " tvg-logo="https://i.postimg.cc/0jvkCrTS/Screenshot-16-7-2026-15318-www-bing.jpg" group-title="KU | KURDISTAN - کوردستان",LD SPORT Cheak
 http://8k.lol:80/19765982173986/15908418752697/898354
 #EXTINF:-1  tvg-name="ASO Sport " tvg-logo="https://i.postimg.cc/W1z28BHf/ASO-Sport.png" group-title="KU | KURDISTAN - کوردستان",ASO Sport
@@ -156,7 +156,7 @@ http://dana8kone.com:8080/ioharxxc/ha731597/392635
 #EXTINF:-1  tvg-name="Kurdistan SPORT " tvg-logo="https://i.postimg.cc/W1z28BHf/ASO-Sport.png" group-title="KU | KURDISTAN - کوردستان",KURDISTAN SPORT
 http://185.95.184.33:25461/11787/2486/165
 #EXTINF:-1  tvg-name="DOUHOK SPORT" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",DOUHOK SPORT
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/189952
+http://myserveriptv.com:2082/live/tarekm47/sd654/300357.ts
 #EXTINF:-1  tvg-name="KANI tV " tvg-logo="" group-title="KU | KURDISTAN - کوردستان",KANI tV
 http://iptvtree.net:8080/Javamicro/0481fbb702/24480
 #EXTINF:-1  tvg-name="ژیاننامەی پێغەمبەری خودا  1" tvg-logo="https://i.postimg.cc/yxhXvVj1/mhhmhd-mhla-fayhq.avif" group-title="KU | KURDISTAN - کوردستان",ژیاننامەی پێغەمبەری خودا  1
@@ -246,9 +246,11 @@ http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/190038
 #EXTINF:-1  tvg-name="NEWLAIN 2" tvg-logo="https://i.postimg.cc/xTg0fd7g/n2.png" group-title="KU | KURDISTAN - کوردستان",NEWLAIN 2
 http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/190039
 #EXTINF:-1  tvg-name="LD NUJEN" tvg-logo="https://www.appcreator24.com/srv/imgs/cards/o3653569_17616449.png?v=3" group-title="KU | KURDISTAN - کوردستان",LD NUJEN
-http://cf-dana.com:8080/live/moseeda11/943720689172/392753.m3u8
+http://myserveriptv.com:2082/live/tarekm47/sd654/325958.ts
 #EXTINF:-1  tvg-name="SHNA TV" tvg-logo="https://i.postimg.cc/26b0p54R/Shna-tv-200.jpg" group-title="KU | KURDISTAN - کوردستان",SHNA TV
 http://shnatv.ddns.net:1935/live/shnatv/playlist.m3u8
+#EXTINF:-1  tvg-name="NIGA FAMILY" tvg-logo="https://i.postimg.cc/y8pxwKv4/iy2Mjdvm4F1lg9edtg-JKV5Opb-Nkp-NRQmvrx0n-FNvg-UC8n-AFRZU-pp-Ule-Ka-Oh-KHCsj7Sn-Y9sew-s160-c-k-c0x00f.jpg" group-title="KU | KURDISTAN - کوردستان",NIGA FAMILY
+http://myserveriptv.com:2082/live/tarekm47/sd654/300431.ts
 #EXTINF:-1  tvg-name="KURD CHANNEL" tvg-logo="https://i.postimg.cc/26ztX34j/Kurd-channel-200.png" group-title="KU | KURDISTAN - کوردستان",KURD CHANNEL
 https://iko-live.akamaized.net/kurdhd/master.m3u8
 #EXTINF:-1  tvg-name="Infinity TV" tvg-logo="https://i.postimg.cc/Fz4q6SsR/infinity.png" group-title="KU | KURDISTAN - کوردستان",Infinity TV
@@ -396,7 +398,7 @@ http://avrstream.com:1935/live/IMKQURANHD/playlist.m3u8
 #EXTINF:-1  tvg-name="EMAN TV" tvg-logo="https://i.postimg.cc/L8jRSH3P/Eman-tv-200.jpg" group-title="IS | ISLAMIC - ئاینی",EMAN TV
 http://avrstream.com:1935/live/emantv/playlist.m3u8
 #EXTINF:-1  tvg-name="ASMAN" tvg-logo="" group-title="IS | ISLAMIC - ئاینی",ASMAN
-http://silka.m3um9xplus.org:2052/live/88577072662804/15518509928643/601512.ts
+http://myserveriptv.com:2082/live/tarekm47/sd654/300314.ts
 #EXTINF:-1  tvg-name="ESRA TV 1" tvg-logo="https://i.postimg.cc/6ptb7tNn/Esra-1-200.png" group-title="IS | ISLAMIC - ئاینی",ESRA TV 1
 https://live20.bozztv.com/giatv/giatv-ESRAHD/ESRAHD/playlist.m3u8
 #EXTINF:-1  tvg-name="ESRA TV 2" tvg-logo="https://i.postimg.cc/XYLHdmVh/Esra-2-200.png" group-title="IS | ISLAMIC - ئاینی",ESRA TV 2
@@ -516,15 +518,15 @@ https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="SP | SPORTS - وەرزشی",ASTERA SPORT
 http://iptvtree.net:8080/Javamicro/0481fbb702/147456
 #EXTINF:-1  tvg-name="LD SPORT" tvg-logo="https://i.postimg.cc/dV5htRzX/images-(2).jpg" group-title="SP | SPORTS - وەرزشی",LD SPORT
-http://dana8kone.com:8080/ioharxxc/ha731597/392638
+http://myserveriptv.com:2082/live/tarekm47/sd654/300396.ts
 #EXTINF:-1  tvg-name="LD SPORT Cheak " tvg-logo="https://i.postimg.cc/0jvkCrTS/Screenshot-16-7-2026-15318-www-bing.jpg" group-title="SP | SPORTS - وەرزشی",LD SPORT Cheak
 http://max4kcdn.com:8080/live/5161699711/3840575058/179614.m3u8
 #EXTINF:-1  tvg-name="ASO Sport " tvg-logo="https://i.postimg.cc/W1z28BHf/ASO-Sport.png" group-title="SP | SPORTS - وەرزشی",ASO Sport
 http://8k.lol:80/19765982173986/15908418752697/898347
 #EXTINF:-1  tvg-name="DOUHOK SPORT" tvg-logo="" group-title="SP | SPORTS - وەرزشی",DOUHOK SPORT
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/189952
+http://myserveriptv.com:2082/live/tarekm47/sd654/300357.ts
 #EXTINF:-1  tvg-name="Dasinya SPORT" tvg-logo="" group-title="SP | SPORTS - وەرزشی",Dasinya SPORT
-http://mag.diamondtv.top:80/pG9TMenC/bFA58Gh/113287
+http://myserveriptv.com:2082/live/tarekm47/sd654/300349.ts
 #EXTINF:-1  tvg-name="Kurdistan SPORT " tvg-logo="https://i.postimg.cc/W1z28BHf/ASO-Sport.png" group-title="SP | SPORTS - وەرزشی",KURDISTAN SPORT
 http://185.95.184.33:25461/11787/2486/165
 #EXTINF:-1  tvg-name="Sper SPORT 1" tvg-logo="" group-title="SP | SPORTS - وەرزشی",Super SPORT 1
@@ -742,13 +744,15 @@ http://iptv.prosto.tv:7000/ch93/video.m3u8
 #EXTINF:-1  tvg-name="WildEarth" tvg-logo="https://i.postimg.cc/XY9JzCtm/Wild-earth-hd-200.png" group-title="DOC | DOCUMRNTARY - دۆکیۆمێنتاری",WildEarth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 #EXTINF:-1  tvg-name="NewLain Movies" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",NewLain Movies
-http://s21tv.co:2082/893963693051/bHksg68fWnri8/807695
+http://myserveriptv.com:2082/live/tarekm47/sd654/325962.ts
 #EXTINF:-1  tvg-name="NewLain Drama" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",NewLain Drama
 http://iptvtree.net:8080/Javamicro/0481fbb702/300748
 #EXTINF:-1  tvg-name="NewLain Bollywood" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",NewLain Bollywood
 http://iptvtree.net:8080/Javamicro/0481fbb702/300747
 #EXTINF:-1  tvg-name="Kurdciname Action" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",Kurdciname Action
 http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/63871
+#EXTINF:-1  tvg-name="DUHOK Movies" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",DUHOK Movies
+https://183.giatvcdn.com/ssh101/Sh/Duhok_Moves/chunks.m3u8
 #EXTINF:-1  tvg-name="beIN MOVIES 1 PREMIERE" tvg-logo="https://i.postimg.cc/YSwThrzw/Bein-movies-1.png" group-title="MOV | MOVIES - مۆڤیس",beIN MOVIES 1 PREMIERE
 http://8k.lol:80/19765982173986/15908418752697/279424
 #EXTINF:-1  tvg-name="beIN MOVIES 2 ACTION" tvg-logo="https://i.postimg.cc/YSwThrzw/Bein-movies-1.png" group-title="MOV | MOVIES - مۆڤیس",beIN MOVIES 2 ACTION
