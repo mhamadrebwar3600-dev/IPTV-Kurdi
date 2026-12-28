@@ -50,7 +50,7 @@ http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 #EXTINF:-1  tvg-name="Peshang" tvg-logo="https://i.postimg.cc/bdXGsDGJ/JVjn-VFh.jpg" group-title="KU | KURDISTAN - کوردستان",Peshang
 https://stream.forcaroo.com/stream/hls/desktop.m3u8
 #EXTINF:-1  tvg-name="UTV" tvg-logo="https://utvhawler.net/images/logo.png" group-title="KU | KURDISTAN - کوردستان",UTV 
-https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8
+http://myserveriptv.com:2082/live/tarekm47/sd654/300473.ts
 #EXTINF:-1  tvg-name="UTV 2" tvg-logo="https://i.postimg.cc/pXtsqpvT/Gemini-Generated-Image-701f3d735efc7166.jpg" group-title="KU | KURDISTAN - کوردستان",UTV 2
 https://183.giatvcdn.com/giatv/giatv-utv2_h88ottplayer/utv2_h88ottplayer/chunks.m3u8
 #EXTINF:-1  tvg-name="Xabir TV" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",Xabir TV
@@ -58,7 +58,7 @@ http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts
 #EXTINF:-1  tvg-name="WAAR" tvg-logo="https://i.postimg.cc/8CfS5HB9/waar-200.jpg" group-title="KU | KURDISTAN - کوردستان",WAAR
 https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
 #EXTINF:-1  tvg-name="Sahar Kurdish" tvg-logo="https://i.postimg.cc/9X70fTh0/9f24aee898e0da7a4880479d41777b76.jpg" group-title="KU | KURDISTAN - کوردستان",Sahar Kurdish
-http://iboli.2223435.xyz:8080/971502555417/362969097728/504306
+http://iboli.2223435.xyz:8080/live/971502555417/362969097728/504306.ts
 #EXTINF:-1  tvg-name="Dangi Quran-Slemani" tvg-logo="https://i.postimg.cc/DyNY10yX/dangi-quran.png" group-title="KU | KURDISTAN - کوردستان",Dangi Quran-Slemani
 https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
 #EXTINF:-1  tvg-name="Shar Quran" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",Shar Quran
@@ -83,6 +83,8 @@ https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
 https://183.giatvcdn.com/giatv/giatv-istar_halabja88/istar_halabja88/chunks.m3u8
 #EXTINF:-1  tvg-name="Babolly" tvg-logo="https://i.postimg.cc/4d2fwCM4/channels4-profile.jpg" group-title="KU | KURDISTAN - کوردستان",Babolly
 http://iptvtree.net:8080/Javamicro/0481fbb702/300700
+#EXTINF:-1  tvg-name="ZHYAR TV" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",ZHYAR TV
+http://myserveriptv.com:2082/live/tarekm47/sd654/325963.ts
 #EXTINF:-1  tvg-name="Raman HD" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",Raman HD
 http://iboli.2223435.xyz:8080/971502555417/362969097728/504324
 #EXTINF:-1  tvg-name="Nishtimani MN" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",Nishtmani MN
@@ -92,9 +94,9 @@ http://185.95.184.33:25461/11787/2486/131
 #EXTINF:-1  tvg-name="Znar" tvg-logo="https://i.postimg.cc/9XZJkz9V/znar.jpg" group-title="KU | KURDISTAN - کوردستان",Znar
 http://dana8kone.com:8080/ioharxxc/ha731597/392689
 #EXTINF:-1  tvg-name="ZED" tvg-logo="https://i.postimg.cc/SNGVy5D4/zed.png" group-title="KU | KURDISTAN - کوردستان",ZED
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/190048
+http://myserveriptv.com:2082/live/tarekm47/sd654/300290.ts
 #EXTINF:-1  tvg-name="ZED +" tvg-logo="https://i.postimg.cc/JnJcSdGS/zed.png" group-title="KU | KURDISTAN - کوردستان",ZED +
-http://dana8kone.com:8080/ioharxxc/ha731597/392775
+http://myserveriptv.com:2082/live/tarekm47/sd654/300482.ts
 #EXTINF:-1  tvg-name="BMC TV" tvg-logo="https://i.postimg.cc/GtcVv2Rm/bmc.png" group-title="KU | KURDISTAN - کوردستان",BMC TV
 http://185.95.184.33:25461/11787/2486/88
 #EXTINF:-1  tvg-name="Radio Sunnat" tvg-logo="https://i.postimg.cc/tJ86GYsr/tvsunnat.jpg" group-title="KU | KURDISTAN - کوردستان",Radio Sunnat
@@ -112,8 +114,8 @@ https://live.host247.net/gk/gksat/chunklist_w1578718171.m3u8
 #EXTINF:-1  tvg-name="dimen tv" tvg-logo="https://i.postimg.cc/vmfNj98N/channels4-profile-(4).jpg" group-title="KU | KURDISTAN - کوردستان",dimen tv
 http://iptvtree.net:8080/Javamicro/0481fbb702/14700
 #EXTINF:-1  tvg-name="LD Anime" tvg-logo="https://i.postimg.cc/D0yp8MrN/Screenshot-2026-09-18-020614-removebg-preview.png" group-title="KU | KURDISTAN - کوردستان",LD Anime
-http://dana8kone.com:8080/ioharxxc/ha731597/392607
-#EXTINF:-1  tvg-name="LD KURDCINAME" tvg-logo="https://i.postimg.cc/D0yp8MrN/Screenshot-2026-09-18-020614-removebg-preview.png" group-title="KU | KURDISTAN - کوردستان",LD KURDCINAME
+http://myserveriptv.com:2082/live/tarekm47/sd654/300392.ts
+#EXTINF:-1  tvg-name="LD KURDCINAME" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.lSXx7cEFHTbHj11g3cNKeQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="KU | KURDISTAN - کوردستان",LD KURDCINAME
 http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/157863
 #EXTINF:-1  tvg-name="LD LIFE" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",LD LIFE
 http://iptvtree.net:8080/Javamicro/0481fbb702/300732
@@ -136,7 +138,7 @@ http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/243475
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="KU | KURDISTAN - کوردستان",NRT SPORT
 http://myserveriptv.com:2082/live/tarekm47/sd654/300289.ts
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="KU | KURDISTAN - کوردستان",AVA SPORT
-http://rahmmax.org:2052/22400103024712/84529037687385/601394
+http://rahmmax.org:2052/live/22400103024712/84529037687385/601394.ts
 #EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="KU | KURDISTAN - کوردستان",AVA SPORT 2
 http://185.95.184.33:25461/11787/2486/4690
 #EXTINF:-1  tvg-name="ASTERA SPORT" tvg-logo="https://i.postimg.cc/TPH5Qj0k/astera-sport.png" group-title="KU | KURDISTAN - کوردستان",ASTERA SPORT
@@ -254,7 +256,7 @@ https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-name="Ranya City" tvg-logo="https://i.postimg.cc/RCYthQb8/OIP-(1).jpg" group-title="KU | KURDISTAN - کوردستان",Ranya City
 https://avr.host247.net/Ranya/RanyaCity/playlist.m3u8
 #EXTINF:-1  tvg-name="Sahar Kurdish" tvg-logo="https://i.postimg.cc/9X70fTh0/9f24aee898e0da7a4880479d41777b76.jpg" group-title="KU | KURDISTAN - کوردستان",Sahar Kurdish
-http://iboli.2223435.xyz:8080/971502555417/362969097728/504306
+http://iboli.2223435.xyz:8080/live/971502555417/362969097728/504306.ts
 #EXTINF:-1  tvg-name="FARMUDA TV" tvg-logo="https://i.postimg.cc/1X0NHMKY/Farmuda-200.jpg" group-title="KU | KURDISTAN - کوردستان",FARMUDA TV
 http://kcstream.ddns.net:1935/kurdcell/asosport/playlist.m3u8
 #EXTINF:-1  tvg-name="Hormzyar" tvg-logo="https://i.postimg.cc/sXnQ7PYr/att-mh-CJm-Zm-Wdwh9a-Iws-NTYHCu-Ug15F97v-UAHd-QJnq0j-Nw-U.jpg" group-title="KU | KURDISTAN - کوردستان",Hormzyar
@@ -502,7 +504,7 @@ https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1  tvg-name="NRT SPORT" tvg-logo="https://i.postimg.cc/FKF0TH4N/nrt-sport.png" group-title="SP | SPORTS - وەرزشی",NRT SPORT
 http://myserveriptv.com:2082/live/tarekm47/sd654/300289.ts
 #EXTINF:-1  tvg-name="AVA SPORT" tvg-logo="https://i.postimg.cc/KjTT1KnW/ava-sport.png" group-title="SP | SPORTS - وەرزشی",AVA SPORT
-http://rahmmax.org:2052/22400103024712/84529037687385/601394
+http://rahmmax.org:2052/live/22400103024712/84529037687385/601394.ts
 #EXTINF:-1  tvg-name="AVA SPORT 2" tvg-logo="https://i.postimg.cc/zXY29QJM/avasport2.png" group-title="SP | SPORTS - وەرزشی",AVA SPORT 2
 http://185.95.184.33:25461/11787/2486/4690
 #EXTINF:-1  tvg-name="Thamanyah 1 " tvg-logo="https://i.postimg.cc/gjGpZQhV/Screenshot-9-7-2026-1739-www-bing-com.jpg" group-title="SP | SPORTS - وەرزشی",Thamanyah 1 4K
@@ -760,7 +762,7 @@ http://8k.lol:80/19765982173986/15908418752697/279428
 #EXTINF:-1  tvg-name="beIN SERIES 2" tvg-logo="https://i.postimg.cc/YSwThrzw/Bein-movies-1.png" group-title="MOV | MOVIES - مۆڤیس",beIN SERIES 2
 http://8k.lol:80/19765982173986/15908418752697/279429
 #EXTINF:-1  tvg-name="beIN DRAMA" tvg-logo="" group-title="MOV | MOVIES - مۆڤیس",beIN DRAMA
-http://8k.lol:80/19765982173986/15908418752697/279430
+https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8
 #EXTINF:-1  tvg-name="Astera Movies" tvg-logo="https://cdn.corenexis.com/f/05hY7iOTUMb.png" group-title="MOV | MOVIES - مۆڤیس",Astera Movies
 http://iptvtree.net:8080/Javamicro/0481fbb702/193421
 #EXTINF:-1  tvg-name="Astera Family" tvg-logo="https://cdn.corenexis.com/f/Sfw2BbO523I.png" group-title="MOV | MOVIES - مۆڤیس",Astera Family
