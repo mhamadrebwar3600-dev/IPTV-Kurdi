@@ -54,7 +54,7 @@ http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 #EXTINF:-1  tvg-name="Peshang" tvg-logo="https://i.postimg.cc/bdXGsDGJ/JVjn-VFh.jpg" group-title="کوردستان",Peshang
 https://stream.forcaroo.com/stream/hls/desktop.m3u8
 #EXTINF:-1  tvg-name="Xabir TV" tvg-logo="https://i.postimg.cc/y60s14XJ/xabirtv.png" group-title="کوردستان",Xabir TV
-http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts
+https://183.giatvcdn.com/giatv/giatv-oneplus_XabirTV/oneplus_XabirTV/chunks.m3u8
 #EXTINF:-1  tvg-name="WAAR" tvg-logo="https://i.postimg.cc/8CfS5HB9/waar-200.jpg" group-title="کوردستان",WAAR
 https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
 #EXTINF:-1  tvg-name="Sahar Kurdish" tvg-logo="https://i.postimg.cc/9X70fTh0/9f24aee898e0da7a4880479d41777b76.jpg" group-title="کوردستان",Sahar Kurdish
@@ -362,7 +362,7 @@ https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
 #EXTINF:-1  tvg-name="KANI tV " tvg-logo="" group-title="ئاینی",KANI tV
 http://iptvtree.net:8080/Javamicro/0481fbb702/24480
 #EXTINF:-1  tvg-name="Xabir TV" tvg-logo="https://i.postimg.cc/y60s14XJ/xabirtv.png" group-title="ئاینی",Xabir TV
-http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts
+https://183.giatvcdn.com/giatv/giatv-oneplus_XabirTV/oneplus_XabirTV/chunks.m3u8
 #EXTINF:-1  tvg-name="Bahrain QURAN" tvg-logo="https://www.bahrainlogos.com/logos/isa-quran-centre/isa-quran-centre-logo-variation-2.svg?v=aad197e1-745e-4ae9-b9d1-ca14f3672ce9" group-title="ئاینی",Bahrain QURAN
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w1615777052_b2487000.m3u8
 #EXTINF:-1  tvg-name="FARMUDA TV" tvg-logo="https://i.postimg.cc/1X0NHMKY/Farmuda-200.jpg" group-title="ئاینی",FARMUDA TV
