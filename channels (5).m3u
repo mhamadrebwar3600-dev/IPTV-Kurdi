@@ -17,7 +17,7 @@ https://hlspackager.akamaized.net/live/DB/K24/HLS/K24-avc1_2500000=10002_mp4a_12
 https://183.giatvcdn.com/giatv/giatv-oneplus/oneplus/chunks.m3u8
 #EXTINF:-1  tvg-name="ONE Kids" tvg-logo="https://i.postimg.cc/HLPJrGWF/one-kids.png" group-title="کوردستان",ONE Kids
 https://183.giatvcdn.com/giatv/giatv-onekids/onekids/chunks.m3u8
-#EXTINF:-1  tvg-name="Kurdsat" tvg-logo="https://i.postimg.cc/90fFXvQh/Kurdsat-200.jpg" group-title="کوردستان",Kurdsat
+#EXTINF:-1  tvg-name="Kurdsat" tvg-logo="https://i.postimg.cc/9MC5zzBR/kurdsat.png" group-title="کوردستان",Kurdsat
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1  tvg-name="UTV" tvg-logo="https://utvhawler.net/images/logo.png" group-title="کوردستان",UTV 
 https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8
@@ -49,7 +49,7 @@ http://iboli.2223435.xyz:8080/971502555417/362969097728/504325
 http://baskhd.ddns.net:40/live/MihrabTV/playlist.m3u8
 #EXTINF:-1  tvg-name="SHAR TV" tvg-logo="https://i.postimg.cc/t4sZNVyj/Shar-tv-200.jpg" group-title="کوردستان",SHAR TV
 http://avrstream.com:1935/live/SHARTV/playlist.m3u8
-#EXTINF:-1  tvg-name="SADA TV" tvg-logo="https://i.postimg.cc/2yCLQcjc/Sada-200.jpg" group-title="کوردستان",SADA TV
+#EXTINF:-1  tvg-name="SADA TV" tvg-logo="https://i.postimg.cc/D07vVBNt/sada.png" group-title="کوردستان",SADA TV
 http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 #EXTINF:-1  tvg-name="Peshang" tvg-logo="https://i.postimg.cc/bdXGsDGJ/JVjn-VFh.jpg" group-title="کوردستان",Peshang
 https://stream.forcaroo.com/stream/hls/desktop.m3u8
@@ -63,6 +63,8 @@ http://iboli.2223435.xyz:8080/971502555417/362969097728/504306
 https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
 #EXTINF:-1  tvg-name="Shar Quran" tvg-logo="" group-title="کوردستان",Shar Quran
 https://183.giatvcdn.com/giatv/giatv-sharqurantv/sharqurantv/playlist.m3u8
+#EXTINF:-1  tvg-name="Kani TV" tvg-logo="" group-title="کوردستان",Kani TV
+http://iptvtree.net:8080/Javamicro/0481fbb702/24480
 #EXTINF:-1  tvg-name="Soran Entertainment" tvg-logo="https://i.postimg.cc/hvvhPYMx/Soran-Entertaintment-200.jpg" group-title="کوردستان",Soran Entertainment
 http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8
 #EXTINF:-1  tvg-name="Amozhgary" tvg-logo="https://i.postimg.cc/269NG3rs/Amozhgary-200.png" group-title="کوردستان",Amozhgary
@@ -119,6 +121,8 @@ http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/157863
 http://iptvtree.net:8080/Javamicro/0481fbb702/300732
 #EXTINF:-1  tvg-name="IMK TV" tvg-logo="https://i.postimg.cc/xCnSNTJK/Screenshot-5-6-2026-213012-www-bing-com.jpg" group-title="کوردستان",IMK TV
 http://imkhd.ddns.net:1935/live/imkhd/tracks-v1a1/mono.m3u8
+#EXTINF:-1  tvg-name="Roya Kids" tvg-logo="https://i.postimg.cc/CLn3KXjY/tom-and-jerri.jpg" group-title="کوردستان",Tom and Jeery
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-name="Qellat" tvg-logo="https://i.postimg.cc/43FWFcHQ/Qellat-200.jpg" group-title="کوردستان",Qellat
 http://213.32.255.86:1935/live/Qellat_tv/playlist.m3u8
 #EXTINF:-1  tvg-name="ONE Plus" tvg-logo="https://i.postimg.cc/MTzdFFFG/e9d24802-983f-441e-bd3f-eaa4cb77972c-removebg-preview-(1).png" group-title="کوردستان",ONE Plus
@@ -161,7 +165,7 @@ http://iptvtree.net:8080/Javamicro/0481fbb702/24480
 http://archive.org/download/omar-mahmud-faqie-2021-kurdish/1.mp4
 #EXTINF:-1  tvg-name="مامۆستا نورالدین ١" tvg-logo="https://i.postimg.cc/nVv5bpk2/dae0f2c1-362c-457f-a5b6-6d0e04c22aab.png" group-title="کوردستان",مامۆستا نورالدین ١
 https://tinyurl.com/teraman1
-#EXTINF:-1  tvg-name="FARMUDA TV" tvg-logo="https://i.postimg.cc/1X0NHMKY/Farmuda-200.jpg" group-title="کوردستان",FARMUDA TV
+#EXTINF:-1  tvg-name="FARMUDA TV" tvg-logo="https://i.postimg.cc/vmPLxNrv/3.png" group-title="کوردستان",FARMUDA TV
 http://avrstream.com:1935/live/FarmodaTV/playlist.m3u8
 #EXTINF:-1  tvg-name="QATAR Quran Kareem" tvg-logo="https://i.postimg.cc/J4NBWn2c/Qatar-Quran.png" group-title="کوردستان",QATAR Quran Kareem
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
@@ -355,17 +359,17 @@ https://app-live.org/live/a267c1b3/index.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/onetvkomall/chunks.m3u8
 #EXTINF:-1  tvg-name="UTV" tvg-logo="https://utvhawler.net/images/logo.png" group-title="IS | ISLAMIC - ئاینی",UTV 
 https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8
-#EXTINF:-1  tvg-name="SADA TV" tvg-logo="https://i.postimg.cc/2yCLQcjc/Sada-200.jpg" group-title="ئاینی",SADA TV
+#EXTINF:-1  tvg-name="SADA TV" tvg-logo="https://i.postimg.cc/D07vVBNt/sada.png" group-title="ئاینی",SADA TV
 http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 #EXTINF:-1  tvg-name="Qatar Quran Kareem" tvg-logo="https://i.postimg.cc/J4NBWn2c/Qatar-Quran.png" group-title="ئاینی",Qatar Quran Kareem
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
-#EXTINF:-1  tvg-name="KANI tV " tvg-logo="" group-title="ئاینی",KANI tV
+#EXTINF:-1  tvg-name="Kani TV" tvg-logo="" group-title="ئاینی",Kani TV
 http://iptvtree.net:8080/Javamicro/0481fbb702/24480
 #EXTINF:-1  tvg-name="Xabir TV" tvg-logo="https://i.postimg.cc/y60s14XJ/xabirtv.png" group-title="ئاینی",Xabir TV
 https://183.giatvcdn.com/giatv/giatv-oneplus_XabirTV/oneplus_XabirTV/chunks.m3u8
 #EXTINF:-1  tvg-name="Bahrain QURAN" tvg-logo="https://www.bahrainlogos.com/logos/isa-quran-centre/isa-quran-centre-logo-variation-2.svg?v=aad197e1-745e-4ae9-b9d1-ca14f3672ce9" group-title="ئاینی",Bahrain QURAN
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w1615777052_b2487000.m3u8
-#EXTINF:-1  tvg-name="FARMUDA TV" tvg-logo="https://i.postimg.cc/1X0NHMKY/Farmuda-200.jpg" group-title="ئاینی",FARMUDA TV
+#EXTINF:-1  tvg-name="FARMUDA TV" tvg-logo="https://i.postimg.cc/vmPLxNrv/3.png" group-title="ئاینی",FARMUDA TV
 http://avrstream.com:1935/live/FarmodaTV/playlist.m3u8
 #EXTINF:-1  tvg-name="ONE Plus" tvg-logo="https://i.postimg.cc/MTzdFFFG/e9d24802-983f-441e-bd3f-eaa4cb77972c-removebg-preview-(1).png" group-title="ئاینی",ONE Plus
 https://183.giatvcdn.com/giatv/giatv-oneplus/oneplus/chunks.m3u8
@@ -496,7 +500,7 @@ https://playlist.fasttvcdn.com/pl/ptllxjd03j6g9oxxjdfapg/roya-kids-originals/pla
 #EXTINF:-1  tvg-name="Toyor Jana" tvg-logo="" group-title="مناڵان",Toyor Jana
 http://xlion.net:8080/live/Hn544326/3177334236/88029.m3u8
 #EXTINF:-1  tvg-name="Roya Kids" tvg-logo="https://i.postimg.cc/CLn3KXjY/tom-and-jerri.jpg" group-title="مناڵان",Tom and Jeery
-https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-name="Taha Kids" tvg-logo="" group-title="مناڵان",Taha Kids
 https://stream.starmenajo.com/hls/app/live/medialist_7806664055920539159_hls.m3u8
 #EXTINF:-1  tvg-name="Baby SHARK" tvg-logo="https://cdn.corenexis.com/f/XoX8ZGEF8dK.jpg" group-title="مناڵان",Baby SHARK
