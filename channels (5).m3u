@@ -77,7 +77,7 @@ http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/209004
 http://m4tavrino.top:8080/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/209005
 #EXTINF:-1  tvg-name="Halabja" tvg-logo="https://i.postimg.cc/L81sTGF3/Halabja-200.jpg" group-title="کوردستان",‌Halabja
 http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
-#EXTINF:-1  tvg-name="test" tvg-logo="" group-title="کوردستان",test
+#EXTINF:-1  tvg-name="QATAR Quran Kareem" tvg-logo="https://i.postimg.cc/J4NBWn2c/Qatar-Quran.png" group-title="کوردستان",QATAR Quran Kareem
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
 #EXTINF:-1  tvg-name="istar QURAN" tvg-logo="" group-title="کوردستان",istar QURAN
 https://183.giatvcdn.com/giatv/giatv-istar_halabja88/istar_halabja88/chunks.m3u8
