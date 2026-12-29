@@ -53,7 +53,7 @@ https://stream.forcaroo.com/stream/hls/desktop.m3u8
 https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8
 #EXTINF:-1  tvg-name="UTV 2" tvg-logo="https://i.postimg.cc/pXtsqpvT/Gemini-Generated-Image-701f3d735efc7166.jpg" group-title="کوردستان",UTV 2
 https://183.giatvcdn.com/giatv/giatv-utv2_h88ottplayer/utv2_h88ottplayer/chunks.m3u8
-#EXTINF:-1  tvg-name="Xabir TV" tvg-logo="" group-title="کوردستان",Xabir TV
+#EXTINF:-1  tvg-name="Xabir TV" tvg-logo="https://i.postimg.cc/HWPBKfXg/xabir.jpg" group-title="کوردستان",Xabir TV
 http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts
 #EXTINF:-1  tvg-name="WAAR" tvg-logo="https://i.postimg.cc/8CfS5HB9/waar-200.jpg" group-title="کوردستان",WAAR
 https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
@@ -353,13 +353,15 @@ https://app-live.org/live/3268334b/index.m3u8
 https://app-live.org/live/a267c1b3/index.m3u8
 #EXTINF:-1  tvg-name="Komall" tvg-logo="https://i.postimg.cc/43wkR7Vs/komal.png" group-title="ئاینی",Komall
 https://183.giatvcdn.com/ssh101/ssh101/onetvkomall/chunks.m3u8
+#EXTINF:-1  tvg-name="UTV" tvg-logo="https://utvhawler.net/images/logo.png" group-title="IS | ISLAMIC - ئاینی",UTV 
+https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8
 #EXTINF:-1  tvg-name="SADA TV" tvg-logo="https://i.postimg.cc/2yCLQcjc/Sada-200.jpg" group-title="ئاینی",SADA TV
 http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 #EXTINF:-1  tvg-name="Qatar Quran Kareem" tvg-logo="https://i.postimg.cc/J4NBWn2c/Qatar-Quran.png" group-title="ئاینی",Qatar Quran Kareem
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
 #EXTINF:-1  tvg-name="KANI tV " tvg-logo="" group-title="ئاینی",KANI tV
 http://iptvtree.net:8080/Javamicro/0481fbb702/24480
-#EXTINF:-1  tvg-name="Xabir TV" tvg-logo="" group-title="ئاینی",Xabir TV
+#EXTINF:-1  tvg-name="Xabir TV" tvg-logo="https://i.postimg.cc/HWPBKfXg/xabir.jpg" group-title="ئاینی",Xabir TV
 http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts
 #EXTINF:-1  tvg-name="Bahrain QURAN" tvg-logo="https://www.bahrainlogos.com/logos/isa-quran-centre/isa-quran-centre-logo-variation-2.svg?v=aad197e1-745e-4ae9-b9d1-ca14f3672ce9" group-title="ئاینی",Bahrain QURAN
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w1615777052_b2487000.m3u8
