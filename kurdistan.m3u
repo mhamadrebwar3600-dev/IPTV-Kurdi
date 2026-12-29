@@ -379,7 +379,7 @@ http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
 #EXTINF:-1  tvg-name="KANI tV " tvg-logo="" group-title="IS | ISLAMIC - ئاینی",KANI tV
 http://iptvtree.net:8080/Javamicro/0481fbb702/24480
-#EXTINF:-1  tvg-name="Xabir TV" tvg-logo="" group-title="IS | ISLAMIC - ئاینی",Xabir TV
+#EXTINF:-1  tvg-name="Xabir TV" tvg-logo="https://i.postimg.cc/HWPBKfXg/xabir.jpg" group-title="IS | ISLAMIC - ئاینی",Xabir TV
 http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts
 #EXTINF:-1  tvg-name="Bahrain QURAN" tvg-logo="https://www.bahrainlogos.com/logos/isa-quran-centre/isa-quran-centre-logo-variation-2.svg?v=aad197e1-745e-4ae9-b9d1-ca14f3672ce9" group-title="IS | ISLAMIC - ئاینی",Bahrain QURAN
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w1615777052_b2487000.m3u8
@@ -638,61 +638,61 @@ http://mmn.mypsx.net:1935/live/mmnhdsport/playlist.m3u8
 #EXTINF:-1  tvg-name="Gawher SPORT" tvg-logo="https://i.postimg.cc/m2GRwH6q/Gawher-sport-200.png" group-title="SP | SPORTS - وەرزشی",Gawher SPORT
 https://cdn.karwan.tv/gewher-sport/index.m3u8
 #EXTINF:-1  tvg-name="beIN SPORTS NEWS" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORTS NEWS
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/881471
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/574554.ts
 #EXTINF:-1  tvg-name="beIN SPORTS GLOBAL" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORTS GLOBAL
-http://myserveriptv.com:2082/live/tarekm47/sd654/257739.ts
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/574555.ts
 #EXTINF:-1  tvg-name="beIN SPORTS 4K/UHD" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORTS 4K/UHD
 http://8k.lol:80/19765982173986/15908418752697/914160
 #EXTINF:-1  tvg-name="beIN Sports 1 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN Sports 1 4K
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6814
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618293.ts
 #EXTINF:-1  tvg-name="beIN Sports 2 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN Sports 2 4K
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6823
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618292.ts
 #EXTINF:-1  tvg-name="beIN Sports 3 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN Sports 3 4K
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6815
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618291.ts
 #EXTINF:-1  tvg-name="beIN Sports 4 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN Sports 4 4K
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6818
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618290.ts
 #EXTINF:-1  tvg-name="beIN Sports 5 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN Sports 5 4K
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6817
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618289.ts
 #EXTINF:-1  tvg-name="beIN Sports 6 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN Sports 6 4K
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6819
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618288.ts
 #EXTINF:-1  tvg-name="beIN Sports 7 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN Sports 7 4K
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6820
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618287.ts
 #EXTINF:-1  tvg-name="beIN Sports 8 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN Sports 8 4K
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6821
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618286.ts
 #EXTINF:-1  tvg-name="beIN Sports 9 4K" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN Sports 9 4K
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6822
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618285.ts
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORT 01 SD" tvg-logo="https://k.top4top.io/p_3339671my1.png" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORT 01 SD
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6814
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618293.ts
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORT 02 SD" tvg-logo="https://k.top4top.io/p_3339671my1.png" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORT 02 SD
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6823
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618292.ts
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORT 03 SD" tvg-logo="https://k.top4top.io/p_3339671my1.png" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORT 03 SD
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6815
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618291.ts
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORT 04 SD" tvg-logo="https://k.top4top.io/p_3339671my1.png" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORT 04 SD
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6818
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618290.ts
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORT 05 SD" tvg-logo="https://k.top4top.io/p_3339671my1.png" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORT 05 SD
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6817
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618289.ts
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORT 06 SD" tvg-logo="https://k.top4top.io/p_3339671my1.png" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORT 06 SD
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6819
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618288.ts
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORT 07 SD" tvg-logo="https://k.top4top.io/p_3339671my1.png" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORT 07 SD
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6820
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618287.ts
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORT 08 SD" tvg-logo="https://k.top4top.io/p_3339671my1.png" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORT 08 SD
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6821
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618286.ts
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORT 09 SD" tvg-logo="https://k.top4top.io/p_3339671my1.png" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",beIN SPORT 09 SD
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/6822
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/618285.ts
 #EXTINF:-1  tvg-name="b-sports xtra" tvg-logo="https://i.postimg.cc/LX5RJCsW/673-bein-sports.jpg" group-title="BEIN S | BEIN SPORTS - بێین سپۆرت",b-sports xtra
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1  tvg-name="ALWAN SPORT 1" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 1
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/852917
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/1742797.ts
 #EXTINF:-1  tvg-name="ALWAN SPORT 2" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 2
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/852920
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/1742794.ts
 #EXTINF:-1  tvg-name="ALWAN SPORT 3" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 3
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/852923
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/1742791.ts
 #EXTINF:-1  tvg-name="ALWAN SPORT 4" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 4
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/852926
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/1742788.ts
 #EXTINF:-1  tvg-name="ALWAN SPORT 5" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 5
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/852929
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/1742785.ts
 #EXTINF:-1  tvg-name="ALWAN SPORT 6" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 6
-http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/852932
+http://cross01.tvct.net:80/live/f0:70:4f:cb:bf:17/SVMJN2UCOB/1742782.ts
 #EXTINF:-1  tvg-name="ALWAN SPORT 7" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 7
 http://vipzd.co:88/MZVZDPSCMX/LNQMCJNHBN/3211412
 #EXTINF:-1  tvg-name="ALWAN SPORT 8" tvg-logo="https://i.postimg.cc/nLL0CkMz/alwaan.jpg" group-title="AL | ALWAN MEDIA - ئەلوان",ALWAN SPORT 8
