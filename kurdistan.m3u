@@ -56,7 +56,7 @@ https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8
 #EXTINF:-1  tvg-name="UTV 2" tvg-logo="https://i.postimg.cc/pXtsqpvT/Gemini-Generated-Image-701f3d735efc7166.jpg" group-title="KU | KURDISTAN - کوردستان",UTV 2
 https://183.giatvcdn.com/giatv/giatv-utv2_h88ottplayer/utv2_h88ottplayer/chunks.m3u8
 #EXTINF:-1  tvg-name="Xabir TV" tvg-logo="https://i.postimg.cc/HWPBKfXg/xabir.jpg" group-title="KU | KURDISTAN - کوردستان",Xabir TV
-http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts
+https://183.giatvcdn.com/giatv/giatv-oneplus_XabirTV/oneplus_XabirTV/chunks.m3u8
 #EXTINF:-1  tvg-name="WAAR" tvg-logo="https://i.postimg.cc/8CfS5HB9/waar-200.jpg" group-title="KU | KURDISTAN - کوردستان",WAAR
 https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
 #EXTINF:-1  tvg-name="Sahar Kurdish" tvg-logo="https://i.postimg.cc/9X70fTh0/9f24aee898e0da7a4880479d41777b76.jpg" group-title="KU | KURDISTAN - کوردستان",Sahar Kurdish
@@ -382,7 +382,7 @@ https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
 #EXTINF:-1  tvg-name="KANI tV " tvg-logo="" group-title="IS | ISLAMIC - ئاینی",KANI tV
 http://iptvtree.net:8080/Javamicro/0481fbb702/24480
 #EXTINF:-1  tvg-name="Xabir TV" tvg-logo="https://i.postimg.cc/HWPBKfXg/xabir.jpg" group-title="IS | ISLAMIC - ئاینی",Xabir TV
-http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts
+https://183.giatvcdn.com/giatv/giatv-oneplus_XabirTV/oneplus_XabirTV/chunks.m3u8
 #EXTINF:-1  tvg-name="Bahrain QURAN" tvg-logo="https://www.bahrainlogos.com/logos/isa-quran-centre/isa-quran-centre-logo-variation-2.svg?v=aad197e1-745e-4ae9-b9d1-ca14f3672ce9" group-title="IS | ISLAMIC - ئاینی",Bahrain QURAN
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w1615777052_b2487000.m3u8
 #EXTINF:-1  tvg-name="FARMUDA TV" tvg-logo="https://i.postimg.cc/1X0NHMKY/Farmuda-200.jpg" group-title="IS | ISLAMIC - ئاینی",FARMUDA TV
