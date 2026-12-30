@@ -67,6 +67,8 @@ https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
 http://myserveriptv.com:2082/live/tarekm47/sd654/300481.ts
 #EXTINF:-1  tvg-name="Shar Quran" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",Shar Quran
 https://183.giatvcdn.com/giatv/giatv-sharqurantv/sharqurantv/playlist.m3u8
+#EXTINF:-1  tvg-name="Biner TV ZAXO" tvg-logo="https://i.postimg.cc/KcNphqXr/BINER.png" group-title="KU | KURDISTAN - کوردستان",Biner TV ZAXO
+https://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8
 #EXTINF:-1  tvg-name="Soran Entertainment" tvg-logo="https://i.postimg.cc/hvvhPYMx/Soran-Entertaintment-200.jpg" group-title="KU | KURDISTAN - کوردستان",Soran Entertainment
 http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8
 #EXTINF:-1  tvg-name="Amozhgary" tvg-logo="https://i.postimg.cc/269NG3rs/Amozhgary-200.png" group-title="KU | KURDISTAN - کوردستان",Amozhgary
