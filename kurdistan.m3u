@@ -67,8 +67,6 @@ https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
 http://myserveriptv.com:2082/live/tarekm47/sd654/300481.ts
 #EXTINF:-1  tvg-name="Shar Quran" tvg-logo="" group-title="KU | KURDISTAN - کوردستان",Shar Quran
 https://183.giatvcdn.com/giatv/giatv-sharqurantv/sharqurantv/playlist.m3u8
-#EXTINF:-1  tvg-name="Biner TV ZAXO" tvg-logo="https://i.postimg.cc/KcNphqXr/BINER.png" group-title="KU | KURDISTAN - کوردستان",Biner TV ZAXO
-https://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8
 #EXTINF:-1  tvg-name="Soran Entertainment" tvg-logo="https://i.postimg.cc/hvvhPYMx/Soran-Entertaintment-200.jpg" group-title="KU | KURDISTAN - کوردستان",Soran Entertainment
 http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8
 #EXTINF:-1  tvg-name="Amozhgary" tvg-logo="https://i.postimg.cc/269NG3rs/Amozhgary-200.png" group-title="KU | KURDISTAN - کوردستان",Amozhgary
@@ -285,6 +283,8 @@ https://avr.host247.net/live/AvarTv/playlist.m3u8
 https://speda1.site/upload/images/spedahd.m3u8
 #EXTINF:-1  tvg-name="Bangawaz" tvg-logo="https://i.postimg.cc/HxwpLK3w/bangawaz.png" group-title="KU | KURDISTAN - کوردستان",Bangawaz
 http://bangawaztv.ddns.net:40/live/bangawaztv/playlist.m3u8
+#EXTINF:-1  tvg-name="Biner TV ZAXO" tvg-logo="https://i.postimg.cc/KcNphqXr/BINER.png" group-title="KU | KURDISTAN - کوردستان",Biner TV ZAXO
+https://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8
 #EXTINF:-1  tvg-name="JIN TV" tvg-logo="https://cdn.corenexis.com/f/zLXEtmTY0a5.png" group-title="KU | KURDISTAN - کوردستان",JIN TV
 https://live.jintv.org/medialive/jintv.m3u8
 #EXTINF:-1  tvg-name="Rudaw" tvg-logo="https://i.postimg.cc/0NFjy64N/Rudaw-logo-200-Elahmadtv.png" group-title="NE | NEWS - هەواڵ",Rudaw
