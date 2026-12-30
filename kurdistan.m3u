@@ -247,7 +247,7 @@ https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
 http://myserveriptv.com:2082/live/tarekm47/sd654/300423.ts
 #EXTINF:-1  tvg-name="NEWLAIN 2" tvg-logo="https://i.postimg.cc/T1HmsM49/photo-2026-07-27-00-27-57.jpg" group-title="KU | KURDISTAN - کوردستان",NEWLAIN 2
 http://myserveriptv.com:2082/live/tarekm47/sd654/300424.ts
-#EXTINF:-1  tvg-name="NEWLAIN KIDS" tvg-logo="https://th.bing.com/th/id/OIP.RNdvXluZBmbpOF1C_sQfBgHaHa?w=108&h=108&c=1&bgcl=a68d15&r=0&o=7&dpr=2&pid=ImgRC&rm=3" group-title="KID | KIDS - منداڵان",NEWLAIN KIDS
+#EXTINF:-1  tvg-name="NEWLAIN KIDS" tvg-logo="https://th.bing.com/th/id/OIP.RNdvXluZBmbpOF1C_sQfBgHaHa?w=108&h=108&c=1&bgcl=a68d15&r=0&o=7&dpr=2&pid=ImgRC&rm=3" group-title="KU | KURDISTAN - کوردستان",NEWLAIN KIDS
 http://myserveriptv.com:2082/live/tarekm47/sd654/300420.ts
 #EXTINF:-1  tvg-name="NewLain Movies" tvg-logo="https://i.postimg.cc/bNWkHPb0/newlain-movies.png" group-title="KU | KURDISTAN - کوردستان",NewLain Movies
 http://myserveriptv.com:2082/live/tarekm47/sd654/325962.ts
